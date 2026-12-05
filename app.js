@@ -23,7 +23,7 @@ async function render(){
  }catch(e){if(id===rendering)$('#main').innerHTML=empty('Unable to open this page.',e.message,location.href,'Try again')}finally{if(id===rendering)animatePage($('#main'))}
 }
 storeEvents(render);opsEvents();
-window.addEventListener('storage',e=>{if(e.key==='ph-bag'||e.key==='ph-saved'){chrome();if(['/bag','/saved'].includes(__kovaRoute()))render()}});
+window.addEventListener('storage',e=>{if(e.key==='kova-market/ph-bag'||e.key==='kova-market/ph-saved'){chrome();if(['/bag','/saved'].includes(__kovaRoute()))render()}});
 window.addEventListener('pageshow',e=>{if(e.persisted)render()});
 await render();
 

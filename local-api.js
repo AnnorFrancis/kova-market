@@ -1,7 +1,7 @@
 // GitHub Pages has no server, so this module stands in for the /api routes in server.mjs.
 // Same endpoints, rules and messages. Orders, import requests and stock are saved in this
 // browser's localStorage (in memory if storage is blocked), so each visitor sees only their own.
-const DB_KEY = 'kova-market-demo';
+const DB_KEY = 'kova-market/demo-db';
 const LISTS = ['catalog.json', 'makers.json', 'market.json', 'fashion.json'];
 let catalog = null, memory = null;
 

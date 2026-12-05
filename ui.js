@@ -13,8 +13,8 @@ export const field=(label,name,attrs='',v='')=>'<label>'+esc(label)+'<input name
 export const select=(label,name,vals,current='')=>'<label>'+esc(label)+'<select name="'+name+'">'+vals.map(v=>'<option '+(v===current?'selected':'')+'>'+esc(v)+'</option>').join('')+'</select></label>';
 export const textArea=(label,name,attrs='')=>'<label>'+esc(label)+'<textarea name="'+name+'" '+attrs+' rows="3"></textarea></label>';
 export function toast(msg){$('#toast').textContent=msg;$('#toast').classList.add('show');clearTimeout(toast.timer);toast.timer=setTimeout(()=>$('#toast').classList.remove('show'),2600)}
-export function local(key,def){try{return JSON.parse(localStorage.getItem('ph-'+key))??def}catch{return def}}
-export function put(key,val){localStorage.setItem('ph-'+key,JSON.stringify(val))}
+export function local(key,def){try{return JSON.parse(localStorage.getItem('kova-market/ph-'+key))??def}catch{return def}}
+export function put(key,val){localStorage.setItem('kova-market/ph-'+key,JSON.stringify(val))}
 export async function api(url,data){return localApi(url,data)}
 export const formData=f=>Object.fromEntries(new FormData(f));
 export function modal(html){const m=$('#modal');m.innerHTML='<button class="round closemodal" aria-label="Close">'+icon('close')+'</button>'+html;m.showModal();m.querySelector('.closemodal').onclick=()=>m.close();m.onclick=e=>{if(e.target===m)m.close()}}
