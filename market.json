@@ -1,0 +1,5616 @@
+[
+  {
+    "id": "km-1",
+    "title": "Essence Mascara Lash Princess",
+    "brand": "Essence",
+    "department": "Beauty",
+    "type": "beauty",
+    "description": "The Essence Mascara Lash Princess is a popular mascara known for its volumizing and lengthening effects. Achieve dramatic lashes with this long-lasting and cruelty-free formula.",
+    "image": "/media/products/km-1.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/1.webp",
+    "source": "https://dummyjson.com/products/1",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 120,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Beauty"
+    },
+    "tags": [
+      "Beauty",
+      "beauty"
+    ]
+  },
+  {
+    "id": "km-2",
+    "title": "Eyeshadow Palette with Mirror",
+    "brand": "Glamour Beauty",
+    "department": "Beauty",
+    "type": "beauty",
+    "description": "The Eyeshadow Palette with Mirror offers a versatile range of eyeshadow shades for creating stunning eye looks. With a built-in mirror, it's convenient for on-the-go makeup application.",
+    "image": "/media/products/km-2.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/1.webp",
+    "source": "https://dummyjson.com/products/2",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 240,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Beauty"
+    },
+    "tags": [
+      "Beauty",
+      "beauty"
+    ]
+  },
+  {
+    "id": "km-3",
+    "title": "Powder Canister",
+    "brand": "Velvet Touch",
+    "department": "Beauty",
+    "type": "beauty",
+    "description": "The Powder Canister is a finely milled setting powder designed to set makeup and control shine. With a lightweight and translucent formula, it provides a smooth and matte finish.",
+    "image": "/media/products/km-3.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/beauty/powder-canister/1.webp",
+    "source": "https://dummyjson.com/products/3",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 180,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Beauty"
+    },
+    "tags": [
+      "Beauty",
+      "beauty"
+    ]
+  },
+  {
+    "id": "km-4",
+    "title": "Red Lipstick",
+    "brand": "Chic Cosmetics",
+    "department": "Beauty",
+    "type": "beauty",
+    "description": "The Red Lipstick is a classic and bold choice for adding a pop of color to your lips. With a creamy and pigmented formula, it provides a vibrant and long-lasting finish.",
+    "image": "/media/products/km-4.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/beauty/red-lipstick/1.webp",
+    "source": "https://dummyjson.com/products/4",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 155,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Beauty"
+    },
+    "tags": [
+      "Beauty",
+      "beauty"
+    ]
+  },
+  {
+    "id": "km-5",
+    "title": "Red Nail Polish",
+    "brand": "Nail Couture",
+    "department": "Beauty",
+    "type": "beauty",
+    "description": "The Red Nail Polish offers a rich and glossy red hue for vibrant and polished nails. With a quick-drying formula, it provides a salon-quality finish at home.",
+    "image": "/media/products/km-5.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/beauty/red-nail-polish/1.webp",
+    "source": "https://dummyjson.com/products/5",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 110,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Beauty"
+    },
+    "tags": [
+      "Beauty",
+      "beauty"
+    ]
+  },
+  {
+    "id": "km-6",
+    "title": "Calvin Klein CK One",
+    "brand": "Calvin Klein",
+    "department": "Fragrance",
+    "type": "fragrances",
+    "description": "CK One by Calvin Klein is a classic unisex fragrance, known for its fresh and clean scent. It's a versatile fragrance suitable for everyday wear.",
+    "image": "/media/products/km-6.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/1.webp",
+    "source": "https://dummyjson.com/products/6",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 600,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Fragrance"
+    },
+    "tags": [
+      "Fragrance",
+      "fragrances"
+    ]
+  },
+  {
+    "id": "km-7",
+    "title": "Chanel Coco Noir Eau De",
+    "brand": "Chanel",
+    "department": "Fragrance",
+    "type": "fragrances",
+    "description": "Coco Noir by Chanel is an elegant and mysterious fragrance, featuring notes of grapefruit, rose, and sandalwood. Perfect for evening occasions.",
+    "image": "/media/products/km-7.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/fragrances/chanel-coco-noir-eau-de/1.webp",
+    "source": "https://dummyjson.com/products/7",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 1560,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Fragrance"
+    },
+    "tags": [
+      "Fragrance",
+      "fragrances"
+    ]
+  },
+  {
+    "id": "km-8",
+    "title": "Dior J'adore",
+    "brand": "Dior",
+    "department": "Fragrance",
+    "type": "fragrances",
+    "description": "J'adore by Dior is a luxurious and floral fragrance, known for its blend of ylang-ylang, rose, and jasmine. It embodies femininity and sophistication.",
+    "image": "/media/products/km-8.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/fragrances/dior-j'adore/1.webp",
+    "source": "https://dummyjson.com/products/8",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 1080,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Fragrance"
+    },
+    "tags": [
+      "Fragrance",
+      "fragrances"
+    ]
+  },
+  {
+    "id": "km-9",
+    "title": "Dolce Shine Eau de",
+    "brand": "Dolce & Gabbana",
+    "department": "Fragrance",
+    "type": "fragrances",
+    "description": "Dolce Shine by Dolce & Gabbana is a vibrant and fruity fragrance, featuring notes of mango, jasmine, and blonde woods. It's a joyful and youthful scent.",
+    "image": "/media/products/km-9.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/fragrances/dolce-shine-eau-de/1.webp",
+    "source": "https://dummyjson.com/products/9",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 840,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Fragrance"
+    },
+    "tags": [
+      "Fragrance",
+      "fragrances"
+    ]
+  },
+  {
+    "id": "km-10",
+    "title": "Gucci Bloom Eau de",
+    "brand": "Gucci",
+    "department": "Fragrance",
+    "type": "fragrances",
+    "description": "Gucci Bloom by Gucci is a floral and captivating fragrance, with notes of tuberose, jasmine, and Rangoon creeper. It's a modern and romantic scent.",
+    "image": "/media/products/km-10.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/1.webp",
+    "source": "https://dummyjson.com/products/10",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 960,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Fragrance"
+    },
+    "tags": [
+      "Fragrance",
+      "fragrances"
+    ]
+  },
+  {
+    "id": "km-11",
+    "title": "Annibale Colombo Bed",
+    "brand": "Annibale Colombo",
+    "department": "Furniture",
+    "type": "furniture",
+    "description": "The Annibale Colombo Bed is a luxurious and elegant bed frame, crafted with high-quality materials for a comfortable and stylish bedroom.",
+    "image": "/media/products/km-11.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/1.webp",
+    "source": "https://dummyjson.com/products/11",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 22800,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Furniture"
+    },
+    "tags": [
+      "Furniture",
+      "furniture"
+    ]
+  },
+  {
+    "id": "km-12",
+    "title": "Annibale Colombo Sofa",
+    "brand": "Annibale Colombo",
+    "department": "Furniture",
+    "type": "furniture",
+    "description": "The Annibale Colombo Sofa is a sophisticated and comfortable seating option, featuring exquisite design and premium upholstery for your living room.",
+    "image": "/media/products/km-12.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-sofa/1.webp",
+    "source": "https://dummyjson.com/products/12",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 30000,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Furniture"
+    },
+    "tags": [
+      "Furniture",
+      "furniture"
+    ]
+  },
+  {
+    "id": "km-13",
+    "title": "Bedside Table African Cherry",
+    "brand": "Furniture Co.",
+    "department": "Furniture",
+    "type": "furniture",
+    "description": "The Bedside Table in African Cherry is a stylish and functional addition to your bedroom, providing convenient storage space and a touch of elegance.",
+    "image": "/media/products/km-13.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/furniture/bedside-table-african-cherry/1.webp",
+    "source": "https://dummyjson.com/products/13",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 3600,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Furniture"
+    },
+    "tags": [
+      "Furniture",
+      "furniture"
+    ]
+  },
+  {
+    "id": "km-14",
+    "title": "Knoll Saarinen Executive Conference Chair",
+    "brand": "Knoll",
+    "department": "Furniture",
+    "type": "furniture",
+    "description": "The Knoll Saarinen Executive Conference Chair is a modern and ergonomic chair, perfect for your office or conference room with its timeless design.",
+    "image": "/media/products/km-14.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/1.webp",
+    "source": "https://dummyjson.com/products/14",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 6000,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Furniture"
+    },
+    "tags": [
+      "Furniture",
+      "furniture"
+    ]
+  },
+  {
+    "id": "km-15",
+    "title": "Wooden Bathroom Sink With Mirror",
+    "brand": "Bath Trends",
+    "department": "Furniture",
+    "type": "furniture",
+    "description": "The Wooden Bathroom Sink with Mirror is a unique and stylish addition to your bathroom, featuring a wooden sink countertop and a matching mirror.",
+    "image": "/media/products/km-15.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/furniture/wooden-bathroom-sink-with-mirror/1.webp",
+    "source": "https://dummyjson.com/products/15",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 9600,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Furniture"
+    },
+    "tags": [
+      "Furniture",
+      "furniture"
+    ]
+  },
+  {
+    "id": "km-16",
+    "title": "Apple",
+    "brand": "Kova selection",
+    "department": "Food & pantry",
+    "type": "groceries",
+    "description": "Fresh and crisp apples, perfect for snacking or incorporating into various recipes.",
+    "image": "/media/products/km-16.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/groceries/apple/1.webp",
+    "source": "https://dummyjson.com/products/16",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 25,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Food & pantry"
+    },
+    "tags": [
+      "Food & pantry",
+      "groceries"
+    ]
+  },
+  {
+    "id": "km-17",
+    "title": "Beef Steak",
+    "brand": "Kova selection",
+    "department": "Food & pantry",
+    "type": "groceries",
+    "description": "High-quality beef steak, great for grilling or cooking to your preferred level of doneness.",
+    "image": "/media/products/km-17.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/groceries/beef-steak/1.webp",
+    "source": "https://dummyjson.com/products/17",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 155,
+    "options": [
+      "500 g"
+    ],
+    "specs": {
+      "Department": "Food & pantry"
+    },
+    "tags": [
+      "Food & pantry",
+      "groceries"
+    ]
+  },
+  {
+    "id": "km-18",
+    "title": "Cat Food",
+    "brand": "Kova selection",
+    "department": "Pet supplies",
+    "type": "groceries",
+    "description": "Nutritious cat food formulated to meet the dietary needs of your feline friend.",
+    "image": "/media/products/km-18.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/groceries/cat-food/1.webp",
+    "source": "https://dummyjson.com/products/18",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 110,
+    "options": [
+      "1 kg"
+    ],
+    "specs": {
+      "Department": "Pet supplies"
+    },
+    "tags": [
+      "Pet supplies",
+      "groceries"
+    ]
+  },
+  {
+    "id": "km-19",
+    "title": "Chicken Meat",
+    "brand": "Kova selection",
+    "department": "Food & pantry",
+    "type": "groceries",
+    "description": "Fresh and tender chicken meat, suitable for various culinary preparations.",
+    "image": "/media/products/km-19.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/groceries/chicken-meat/1.webp",
+    "source": "https://dummyjson.com/products/19",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 120,
+    "options": [
+      "1 kg"
+    ],
+    "specs": {
+      "Department": "Food & pantry"
+    },
+    "tags": [
+      "Food & pantry",
+      "groceries"
+    ]
+  },
+  {
+    "id": "km-20",
+    "title": "Cooking Oil",
+    "brand": "Kova selection",
+    "department": "Food & pantry",
+    "type": "groceries",
+    "description": "Versatile cooking oil suitable for frying, sautéing, and various culinary applications.",
+    "image": "/media/products/km-20.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/groceries/cooking-oil/1.webp",
+    "source": "https://dummyjson.com/products/20",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 60,
+    "options": [
+      "1 L"
+    ],
+    "specs": {
+      "Department": "Food & pantry"
+    },
+    "tags": [
+      "Food & pantry",
+      "groceries"
+    ]
+  },
+  {
+    "id": "km-21",
+    "title": "Cucumber",
+    "brand": "Kova selection",
+    "department": "Food & pantry",
+    "type": "groceries",
+    "description": "Crisp and hydrating cucumbers, ideal for salads, snacks, or as a refreshing side.",
+    "image": "/media/products/km-21.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/groceries/cucumber/1.webp",
+    "source": "https://dummyjson.com/products/21",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 20,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Food & pantry"
+    },
+    "tags": [
+      "Food & pantry",
+      "groceries"
+    ]
+  },
+  {
+    "id": "km-22",
+    "title": "Dog Food",
+    "brand": "Kova selection",
+    "department": "Pet supplies",
+    "type": "groceries",
+    "description": "Specially formulated dog food designed to provide essential nutrients for your canine companion.",
+    "image": "/media/products/km-22.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/groceries/dog-food/1.webp",
+    "source": "https://dummyjson.com/products/22",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 130,
+    "options": [
+      "1 kg"
+    ],
+    "specs": {
+      "Department": "Pet supplies"
+    },
+    "tags": [
+      "Pet supplies",
+      "groceries"
+    ]
+  },
+  {
+    "id": "km-23",
+    "title": "Eggs",
+    "brand": "Kova selection",
+    "department": "Food & pantry",
+    "type": "groceries",
+    "description": "Fresh eggs, a versatile ingredient for baking, cooking, or breakfast.",
+    "image": "/media/products/km-23.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/groceries/eggs/1.webp",
+    "source": "https://dummyjson.com/products/23",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 35,
+    "options": [
+      "6 pack"
+    ],
+    "specs": {
+      "Department": "Food & pantry"
+    },
+    "tags": [
+      "Food & pantry",
+      "groceries"
+    ]
+  },
+  {
+    "id": "km-24",
+    "title": "Fish Steak",
+    "brand": "Kova selection",
+    "department": "Food & pantry",
+    "type": "groceries",
+    "description": "Quality fish steak, suitable for grilling, baking, or pan-searing.",
+    "image": "/media/products/km-24.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/groceries/fish-steak/1.webp",
+    "source": "https://dummyjson.com/products/24",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 180,
+    "options": [
+      "500 g"
+    ],
+    "specs": {
+      "Department": "Food & pantry"
+    },
+    "tags": [
+      "Food & pantry",
+      "groceries"
+    ]
+  },
+  {
+    "id": "km-25",
+    "title": "Green Bell Pepper",
+    "brand": "Kova selection",
+    "department": "Food & pantry",
+    "type": "groceries",
+    "description": "Fresh and vibrant green bell pepper, perfect for adding color and flavor to your dishes.",
+    "image": "/media/products/km-25.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/groceries/green-bell-pepper/1.webp",
+    "source": "https://dummyjson.com/products/25",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 15,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Food & pantry"
+    },
+    "tags": [
+      "Food & pantry",
+      "groceries"
+    ]
+  },
+  {
+    "id": "km-26",
+    "title": "Green Chili Pepper",
+    "brand": "Kova selection",
+    "department": "Food & pantry",
+    "type": "groceries",
+    "description": "Spicy green chili pepper, ideal for adding heat to your favorite recipes.",
+    "image": "/media/products/km-26.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/groceries/green-chili-pepper/1.webp",
+    "source": "https://dummyjson.com/products/26",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 10,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Food & pantry"
+    },
+    "tags": [
+      "Food & pantry",
+      "groceries"
+    ]
+  },
+  {
+    "id": "km-27",
+    "title": "Honey Jar",
+    "brand": "Kova selection",
+    "department": "Food & pantry",
+    "type": "groceries",
+    "description": "Pure and natural honey in a convenient jar, perfect for sweetening beverages or drizzling over food.",
+    "image": "/media/products/km-27.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/groceries/honey-jar/1.webp",
+    "source": "https://dummyjson.com/products/27",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 85,
+    "options": [
+      "350 g"
+    ],
+    "specs": {
+      "Department": "Food & pantry"
+    },
+    "tags": [
+      "Food & pantry",
+      "groceries"
+    ]
+  },
+  {
+    "id": "km-28",
+    "title": "Ice Cream",
+    "brand": "Kova selection",
+    "department": "Food & pantry",
+    "type": "groceries",
+    "description": "Creamy and delicious ice cream, available in various flavors for a delightful treat.",
+    "image": "/media/products/km-28.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/groceries/ice-cream/1.webp",
+    "source": "https://dummyjson.com/products/28",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 65,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Food & pantry"
+    },
+    "tags": [
+      "Food & pantry",
+      "groceries"
+    ]
+  },
+  {
+    "id": "km-29",
+    "title": "Juice",
+    "brand": "Kova selection",
+    "department": "Food & pantry",
+    "type": "groceries",
+    "description": "Refreshing fruit juice, packed with vitamins and great for staying hydrated.",
+    "image": "/media/products/km-29.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/groceries/juice/1.webp",
+    "source": "https://dummyjson.com/products/29",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 50,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Food & pantry"
+    },
+    "tags": [
+      "Food & pantry",
+      "groceries"
+    ]
+  },
+  {
+    "id": "km-30",
+    "title": "Kiwi",
+    "brand": "Kova selection",
+    "department": "Food & pantry",
+    "type": "groceries",
+    "description": "Nutrient-rich kiwi, perfect for snacking or adding a tropical twist to your dishes.",
+    "image": "/media/products/km-30.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/groceries/kiwi/1.webp",
+    "source": "https://dummyjson.com/products/30",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 30,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Food & pantry"
+    },
+    "tags": [
+      "Food & pantry",
+      "groceries"
+    ]
+  },
+  {
+    "id": "km-31",
+    "title": "Lemon",
+    "brand": "Kova selection",
+    "department": "Food & pantry",
+    "type": "groceries",
+    "description": "Zesty and tangy lemons, versatile for cooking, baking, or making refreshing beverages.",
+    "image": "/media/products/km-31.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/groceries/lemon/1.webp",
+    "source": "https://dummyjson.com/products/31",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 10,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Food & pantry"
+    },
+    "tags": [
+      "Food & pantry",
+      "groceries"
+    ]
+  },
+  {
+    "id": "km-32",
+    "title": "Milk",
+    "brand": "Kova selection",
+    "department": "Food & pantry",
+    "type": "groceries",
+    "description": "Fresh and nutritious milk, a staple for various recipes and daily consumption.",
+    "image": "/media/products/km-32.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/groceries/milk/1.webp",
+    "source": "https://dummyjson.com/products/32",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 40,
+    "options": [
+      "1 L"
+    ],
+    "specs": {
+      "Department": "Food & pantry"
+    },
+    "tags": [
+      "Food & pantry",
+      "groceries"
+    ]
+  },
+  {
+    "id": "km-33",
+    "title": "Mulberry",
+    "brand": "Kova selection",
+    "department": "Food & pantry",
+    "type": "groceries",
+    "description": "Sweet and juicy mulberries, perfect for snacking or adding to desserts and cereals.",
+    "image": "/media/products/km-33.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/groceries/mulberry/1.webp",
+    "source": "https://dummyjson.com/products/33",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 60,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Food & pantry"
+    },
+    "tags": [
+      "Food & pantry",
+      "groceries"
+    ]
+  },
+  {
+    "id": "km-34",
+    "title": "Nescafe Coffee",
+    "brand": "Kova selection",
+    "department": "Food & pantry",
+    "type": "groceries",
+    "description": "Quality coffee from Nescafe, available in various blends for a rich and satisfying cup.",
+    "image": "/media/products/km-34.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/groceries/nescafe-coffee/1.webp",
+    "source": "https://dummyjson.com/products/34",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 95,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Food & pantry"
+    },
+    "tags": [
+      "Food & pantry",
+      "groceries"
+    ]
+  },
+  {
+    "id": "km-35",
+    "title": "Potatoes",
+    "brand": "Kova selection",
+    "department": "Food & pantry",
+    "type": "groceries",
+    "description": "Versatile and starchy potatoes, great for roasting, mashing, or as a side dish.",
+    "image": "/media/products/km-35.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/groceries/potatoes/1.webp",
+    "source": "https://dummyjson.com/products/35",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 25,
+    "options": [
+      "1 kg"
+    ],
+    "specs": {
+      "Department": "Food & pantry"
+    },
+    "tags": [
+      "Food & pantry",
+      "groceries"
+    ]
+  },
+  {
+    "id": "km-36",
+    "title": "Protein Powder",
+    "brand": "Kova selection",
+    "department": "Sport & fitness",
+    "type": "groceries",
+    "description": "Nutrient-packed protein powder, ideal for supplementing your diet with essential proteins.",
+    "image": "/media/products/km-36.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/groceries/protein-powder/1.webp",
+    "source": "https://dummyjson.com/products/36",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 240,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Sport & fitness"
+    },
+    "tags": [
+      "Sport & fitness",
+      "groceries"
+    ]
+  },
+  {
+    "id": "km-37",
+    "title": "Red Onions",
+    "brand": "Kova selection",
+    "department": "Food & pantry",
+    "type": "groceries",
+    "description": "Flavorful and aromatic red onions, perfect for adding depth to your savory dishes.",
+    "image": "/media/products/km-37.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/groceries/red-onions/1.webp",
+    "source": "https://dummyjson.com/products/37",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 25,
+    "options": [
+      "500 g"
+    ],
+    "specs": {
+      "Department": "Food & pantry"
+    },
+    "tags": [
+      "Food & pantry",
+      "groceries"
+    ]
+  },
+  {
+    "id": "km-38",
+    "title": "Rice",
+    "brand": "Kova selection",
+    "department": "Food & pantry",
+    "type": "groceries",
+    "description": "High-quality rice, a staple for various cuisines and a versatile base for many dishes.",
+    "image": "/media/products/km-38.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/groceries/rice/1.webp",
+    "source": "https://dummyjson.com/products/38",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 70,
+    "options": [
+      "1 kg"
+    ],
+    "specs": {
+      "Department": "Food & pantry"
+    },
+    "tags": [
+      "Food & pantry",
+      "groceries"
+    ]
+  },
+  {
+    "id": "km-39",
+    "title": "Soft Drinks",
+    "brand": "Kova selection",
+    "department": "Food & pantry",
+    "type": "groceries",
+    "description": "Assorted soft drinks in various flavors, perfect for refreshing beverages.",
+    "image": "/media/products/km-39.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/groceries/soft-drinks/1.webp",
+    "source": "https://dummyjson.com/products/39",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 25,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Food & pantry"
+    },
+    "tags": [
+      "Food & pantry",
+      "groceries"
+    ]
+  },
+  {
+    "id": "km-40",
+    "title": "Strawberry",
+    "brand": "Kova selection",
+    "department": "Food & pantry",
+    "type": "groceries",
+    "description": "Sweet and succulent strawberries, great for snacking, desserts, or blending into smoothies.",
+    "image": "/media/products/km-40.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/groceries/strawberry/1.webp",
+    "source": "https://dummyjson.com/products/40",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 50,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Food & pantry"
+    },
+    "tags": [
+      "Food & pantry",
+      "groceries"
+    ]
+  },
+  {
+    "id": "km-41",
+    "title": "Tissue Paper Box",
+    "brand": "Kova selection",
+    "department": "Essentials",
+    "type": "groceries",
+    "description": "Convenient tissue paper box for everyday use, providing soft and absorbent tissues.",
+    "image": "/media/products/km-41.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/groceries/tissue-paper-box/1.webp",
+    "source": "https://dummyjson.com/products/41",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 30,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Essentials"
+    },
+    "tags": [
+      "Essentials",
+      "groceries"
+    ]
+  },
+  {
+    "id": "km-42",
+    "title": "Water",
+    "brand": "Kova selection",
+    "department": "Food & pantry",
+    "type": "groceries",
+    "description": "Pure and refreshing bottled water, essential for staying hydrated throughout the day.",
+    "image": "/media/products/km-42.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/groceries/water/1.webp",
+    "source": "https://dummyjson.com/products/42",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 10,
+    "options": [
+      "1.5 L"
+    ],
+    "specs": {
+      "Department": "Food & pantry"
+    },
+    "tags": [
+      "Food & pantry",
+      "groceries"
+    ]
+  },
+  {
+    "id": "km-43",
+    "title": "Decoration Swing",
+    "brand": "Kova selection",
+    "department": "Decor & lighting",
+    "type": "home decoration",
+    "description": "The Decoration Swing is a charming addition to your home decor. Crafted with intricate details, it adds a touch of elegance and whimsy to any room.",
+    "image": "/media/products/km-43.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/home-decoration/decoration-swing/1.webp",
+    "source": "https://dummyjson.com/products/43",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 720,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Decor & lighting"
+    },
+    "tags": [
+      "Decor & lighting",
+      "home decoration"
+    ]
+  },
+  {
+    "id": "km-44",
+    "title": "Family Tree Photo Frame",
+    "brand": "Kova selection",
+    "department": "Decor & lighting",
+    "type": "home decoration",
+    "description": "The Family Tree Photo Frame is a sentimental and stylish way to display your cherished family memories. With multiple photo slots, it tells the story of your loved ones.",
+    "image": "/media/products/km-44.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/home-decoration/family-tree-photo-frame/1.webp",
+    "source": "https://dummyjson.com/products/44",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 360,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Decor & lighting"
+    },
+    "tags": [
+      "Decor & lighting",
+      "home decoration"
+    ]
+  },
+  {
+    "id": "km-45",
+    "title": "House Showpiece Plant",
+    "brand": "Kova selection",
+    "department": "Decor & lighting",
+    "type": "home decoration",
+    "description": "The House Showpiece Plant is an artificial plant that brings a touch of nature to your home without the need for maintenance. It adds greenery and style to any space.",
+    "image": "/media/products/km-45.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/home-decoration/house-showpiece-plant/1.webp",
+    "source": "https://dummyjson.com/products/45",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 480,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Decor & lighting"
+    },
+    "tags": [
+      "Decor & lighting",
+      "home decoration"
+    ]
+  },
+  {
+    "id": "km-46",
+    "title": "Plant Pot",
+    "brand": "Kova selection",
+    "department": "Decor & lighting",
+    "type": "home decoration",
+    "description": "The Plant Pot is a stylish container for your favorite plants. With a sleek design, it complements your indoor or outdoor garden, adding a modern touch to your plant display.",
+    "image": "/media/products/km-46.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/1.webp",
+    "source": "https://dummyjson.com/products/46",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 180,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Decor & lighting"
+    },
+    "tags": [
+      "Decor & lighting",
+      "home decoration"
+    ]
+  },
+  {
+    "id": "km-47",
+    "title": "Table Lamp",
+    "brand": "Kova selection",
+    "department": "Decor & lighting",
+    "type": "home decoration",
+    "description": "The Table Lamp is a functional and decorative lighting solution for your living space. With a modern design, it provides both ambient and task lighting, enhancing the atmosphere.",
+    "image": "/media/products/km-47.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/home-decoration/table-lamp/1.webp",
+    "source": "https://dummyjson.com/products/47",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 600,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Decor & lighting"
+    },
+    "tags": [
+      "Decor & lighting",
+      "home decoration"
+    ]
+  },
+  {
+    "id": "km-48",
+    "title": "Bamboo Spatula",
+    "brand": "Kova selection",
+    "department": "Kitchen",
+    "type": "kitchen accessories",
+    "description": "The Bamboo Spatula is a versatile kitchen tool made from eco-friendly bamboo. Ideal for flipping, stirring, and serving various dishes.",
+    "image": "/media/products/km-48.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/kitchen-accessories/bamboo-spatula/1.webp",
+    "source": "https://dummyjson.com/products/48",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 95,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Kitchen"
+    },
+    "tags": [
+      "Kitchen",
+      "kitchen accessories"
+    ]
+  },
+  {
+    "id": "km-49",
+    "title": "Black Aluminium Cup",
+    "brand": "Kova selection",
+    "department": "Kitchen",
+    "type": "kitchen accessories",
+    "description": "The Black Aluminium Cup is a stylish and durable cup suitable for both hot and cold beverages. Its sleek black design adds a modern touch to your drinkware collection.",
+    "image": "/media/products/km-49.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-aluminium-cup/1.webp",
+    "source": "https://dummyjson.com/products/49",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 70,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Kitchen"
+    },
+    "tags": [
+      "Kitchen",
+      "kitchen accessories"
+    ]
+  },
+  {
+    "id": "km-50",
+    "title": "Black Whisk",
+    "brand": "Kova selection",
+    "department": "Kitchen",
+    "type": "kitchen accessories",
+    "description": "The Black Whisk is a kitchen essential for whisking and beating ingredients. Its ergonomic handle and sleek design make it a practical and stylish tool.",
+    "image": "/media/products/km-50.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-whisk/1.webp",
+    "source": "https://dummyjson.com/products/50",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 120,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Kitchen"
+    },
+    "tags": [
+      "Kitchen",
+      "kitchen accessories"
+    ]
+  },
+  {
+    "id": "km-51",
+    "title": "Boxed Blender",
+    "brand": "Kova selection",
+    "department": "Appliances",
+    "type": "kitchen accessories",
+    "description": "The Boxed Blender is a powerful and compact blender perfect for smoothies, shakes, and more. Its convenient design and multiple functions make it a versatile kitchen appliance.",
+    "image": "/media/products/km-51.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/kitchen-accessories/boxed-blender/1.webp",
+    "source": "https://dummyjson.com/products/51",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 480,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Appliances"
+    },
+    "tags": [
+      "Appliances",
+      "kitchen accessories"
+    ]
+  },
+  {
+    "id": "km-52",
+    "title": "Carbon Steel Wok",
+    "brand": "Kova selection",
+    "department": "Kitchen",
+    "type": "kitchen accessories",
+    "description": "The Carbon Steel Wok is a versatile cooking pan suitable for stir-frying, sautéing, and deep frying. Its sturdy construction ensures even heat distribution for delicious meals.",
+    "image": "/media/products/km-52.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/kitchen-accessories/carbon-steel-wok/1.webp",
+    "source": "https://dummyjson.com/products/52",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 360,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Kitchen"
+    },
+    "tags": [
+      "Kitchen",
+      "kitchen accessories"
+    ]
+  },
+  {
+    "id": "km-53",
+    "title": "Chopping Board",
+    "brand": "Kova selection",
+    "department": "Kitchen",
+    "type": "kitchen accessories",
+    "description": "The Chopping Board is an essential kitchen accessory for food preparation. Made from durable material, it provides a safe and hygienic surface for cutting and chopping.",
+    "image": "/media/products/km-53.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/kitchen-accessories/chopping-board/1.webp",
+    "source": "https://dummyjson.com/products/53",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 155,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Kitchen"
+    },
+    "tags": [
+      "Kitchen",
+      "kitchen accessories"
+    ]
+  },
+  {
+    "id": "km-54",
+    "title": "Citrus Squeezer Yellow",
+    "brand": "Kova selection",
+    "department": "Kitchen",
+    "type": "kitchen accessories",
+    "description": "The Citrus Squeezer in Yellow is a handy tool for extracting juice from citrus fruits. Its vibrant color adds a cheerful touch to your kitchen gadgets.",
+    "image": "/media/products/km-54.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/kitchen-accessories/citrus-squeezer-yellow/1.webp",
+    "source": "https://dummyjson.com/products/54",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 110,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Kitchen"
+    },
+    "tags": [
+      "Kitchen",
+      "kitchen accessories"
+    ]
+  },
+  {
+    "id": "km-55",
+    "title": "Egg Slicer",
+    "brand": "Kova selection",
+    "department": "Kitchen",
+    "type": "kitchen accessories",
+    "description": "The Egg Slicer is a convenient tool for slicing boiled eggs evenly. It's perfect for salads, sandwiches, and other dishes where sliced eggs are desired.",
+    "image": "/media/products/km-55.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/kitchen-accessories/egg-slicer/1.webp",
+    "source": "https://dummyjson.com/products/55",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 85,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Kitchen"
+    },
+    "tags": [
+      "Kitchen",
+      "kitchen accessories"
+    ]
+  },
+  {
+    "id": "km-56",
+    "title": "Electric Stove",
+    "brand": "Kova selection",
+    "department": "Appliances",
+    "type": "kitchen accessories",
+    "description": "The Electric Stove provides a portable and efficient cooking solution. Ideal for small kitchens or as an additional cooking surface for various culinary needs.",
+    "image": "/media/products/km-56.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/kitchen-accessories/electric-stove/1.webp",
+    "source": "https://dummyjson.com/products/56",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 600,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Appliances"
+    },
+    "tags": [
+      "Appliances",
+      "kitchen accessories"
+    ]
+  },
+  {
+    "id": "km-57",
+    "title": "Fine Mesh Strainer",
+    "brand": "Kova selection",
+    "department": "Kitchen",
+    "type": "kitchen accessories",
+    "description": "The Fine Mesh Strainer is a versatile tool for straining liquids and sifting dry ingredients. Its fine mesh ensures efficient filtering for smooth cooking and baking.",
+    "image": "/media/products/km-57.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/kitchen-accessories/fine-mesh-strainer/1.webp",
+    "source": "https://dummyjson.com/products/57",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 120,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Kitchen"
+    },
+    "tags": [
+      "Kitchen",
+      "kitchen accessories"
+    ]
+  },
+  {
+    "id": "km-58",
+    "title": "Fork",
+    "brand": "Kova selection",
+    "department": "Kitchen",
+    "type": "kitchen accessories",
+    "description": "The Fork is a classic utensil for various dining and serving purposes. Its durable and ergonomic design makes it a reliable choice for everyday use.",
+    "image": "/media/products/km-58.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/kitchen-accessories/fork/1.webp",
+    "source": "https://dummyjson.com/products/58",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 50,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Kitchen"
+    },
+    "tags": [
+      "Kitchen",
+      "kitchen accessories"
+    ]
+  },
+  {
+    "id": "km-59",
+    "title": "Glass",
+    "brand": "Kova selection",
+    "department": "Kitchen",
+    "type": "kitchen accessories",
+    "description": "The Glass is a versatile and elegant drinking vessel suitable for a variety of beverages. Its clear design allows you to enjoy the colors and textures of your drinks.",
+    "image": "/media/products/km-59.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/kitchen-accessories/glass/1.webp",
+    "source": "https://dummyjson.com/products/59",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 60,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Kitchen"
+    },
+    "tags": [
+      "Kitchen",
+      "kitchen accessories"
+    ]
+  },
+  {
+    "id": "km-60",
+    "title": "Grater Black",
+    "brand": "Kova selection",
+    "department": "Kitchen",
+    "type": "kitchen accessories",
+    "description": "The Grater in Black is a handy kitchen tool for grating cheese, vegetables, and more. Its sleek design and sharp blades make food preparation efficient and easy.",
+    "image": "/media/products/km-60.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/kitchen-accessories/grater-black/1.webp",
+    "source": "https://dummyjson.com/products/60",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 130,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Kitchen"
+    },
+    "tags": [
+      "Kitchen",
+      "kitchen accessories"
+    ]
+  },
+  {
+    "id": "km-61",
+    "title": "Hand Blender",
+    "brand": "Kova selection",
+    "department": "Appliances",
+    "type": "kitchen accessories",
+    "description": "The Hand Blender is a versatile kitchen appliance for blending, pureeing, and mixing. Its compact design and powerful motor make it a convenient tool for various recipes.",
+    "image": "/media/products/km-61.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/kitchen-accessories/hand-blender/1.webp",
+    "source": "https://dummyjson.com/products/61",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 420,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Appliances"
+    },
+    "tags": [
+      "Appliances",
+      "kitchen accessories"
+    ]
+  },
+  {
+    "id": "km-62",
+    "title": "Ice Cube Tray",
+    "brand": "Kova selection",
+    "department": "Kitchen",
+    "type": "kitchen accessories",
+    "description": "The Ice Cube Tray is a practical accessory for making ice cubes in various shapes. Perfect for keeping your drinks cool and adding a fun element to your beverages.",
+    "image": "/media/products/km-62.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/kitchen-accessories/ice-cube-tray/1.webp",
+    "source": "https://dummyjson.com/products/62",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 70,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Kitchen"
+    },
+    "tags": [
+      "Kitchen",
+      "kitchen accessories"
+    ]
+  },
+  {
+    "id": "km-63",
+    "title": "Kitchen Sieve",
+    "brand": "Kova selection",
+    "department": "Kitchen",
+    "type": "kitchen accessories",
+    "description": "The Kitchen Sieve is a versatile tool for sifting and straining dry and wet ingredients. Its fine mesh design ensures smooth results in your cooking and baking.",
+    "image": "/media/products/km-63.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/kitchen-accessories/kitchen-sieve/1.webp",
+    "source": "https://dummyjson.com/products/63",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 95,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Kitchen"
+    },
+    "tags": [
+      "Kitchen",
+      "kitchen accessories"
+    ]
+  },
+  {
+    "id": "km-64",
+    "title": "Knife",
+    "brand": "Kova selection",
+    "department": "Kitchen",
+    "type": "kitchen accessories",
+    "description": "The Knife is an essential kitchen tool for chopping, slicing, and dicing. Its sharp blade and ergonomic handle make it a reliable choice for food preparation.",
+    "image": "/media/products/km-64.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/kitchen-accessories/knife/1.webp",
+    "source": "https://dummyjson.com/products/64",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 180,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Kitchen"
+    },
+    "tags": [
+      "Kitchen",
+      "kitchen accessories"
+    ]
+  },
+  {
+    "id": "km-65",
+    "title": "Lunch Box",
+    "brand": "Kova selection",
+    "department": "Kitchen",
+    "type": "kitchen accessories",
+    "description": "The Lunch Box is a convenient and portable container for packing and carrying your meals. With compartments for different foods, it's perfect for on-the-go dining.",
+    "image": "/media/products/km-65.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/kitchen-accessories/lunch-box/1.webp",
+    "source": "https://dummyjson.com/products/65",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 155,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Kitchen"
+    },
+    "tags": [
+      "Kitchen",
+      "kitchen accessories"
+    ]
+  },
+  {
+    "id": "km-66",
+    "title": "Microwave Oven",
+    "brand": "Kova selection",
+    "department": "Appliances",
+    "type": "kitchen accessories",
+    "description": "The Microwave Oven is a versatile kitchen appliance for quick and efficient cooking, reheating, and defrosting. Its compact size makes it suitable for various kitchen setups.",
+    "image": "/media/products/km-66.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/kitchen-accessories/microwave-oven/1.webp",
+    "source": "https://dummyjson.com/products/66",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 1080,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Appliances"
+    },
+    "tags": [
+      "Appliances",
+      "kitchen accessories"
+    ]
+  },
+  {
+    "id": "km-67",
+    "title": "Mug Tree Stand",
+    "brand": "Kova selection",
+    "department": "Kitchen",
+    "type": "kitchen accessories",
+    "description": "The Mug Tree Stand is a stylish and space-saving solution for organizing your mugs. Keep your favorite mugs easily accessible and neatly displayed in your kitchen.",
+    "image": "/media/products/km-67.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/kitchen-accessories/mug-tree-stand/1.webp",
+    "source": "https://dummyjson.com/products/67",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 190,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Kitchen"
+    },
+    "tags": [
+      "Kitchen",
+      "kitchen accessories"
+    ]
+  },
+  {
+    "id": "km-68",
+    "title": "Pan",
+    "brand": "Kova selection",
+    "department": "Kitchen",
+    "type": "kitchen accessories",
+    "description": "The Pan is a versatile and essential cookware item for frying, sautéing, and cooking various dishes. Its non-stick coating ensures easy food release and cleanup.",
+    "image": "/media/products/km-68.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/kitchen-accessories/pan/1.webp",
+    "source": "https://dummyjson.com/products/68",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 300,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Kitchen"
+    },
+    "tags": [
+      "Kitchen",
+      "kitchen accessories"
+    ]
+  },
+  {
+    "id": "km-69",
+    "title": "Plate",
+    "brand": "Kova selection",
+    "department": "Kitchen",
+    "type": "kitchen accessories",
+    "description": "The Plate is a classic and essential dishware item for serving meals. Its durable and stylish design makes it suitable for everyday use or special occasions.",
+    "image": "/media/products/km-69.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/kitchen-accessories/plate/1.webp",
+    "source": "https://dummyjson.com/products/69",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 50,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Kitchen"
+    },
+    "tags": [
+      "Kitchen",
+      "kitchen accessories"
+    ]
+  },
+  {
+    "id": "km-70",
+    "title": "Red Tongs",
+    "brand": "Kova selection",
+    "department": "Kitchen",
+    "type": "kitchen accessories",
+    "description": "The Red Tongs are versatile kitchen tongs suitable for various cooking and serving tasks. Their vibrant color adds a pop of excitement to your kitchen utensils.",
+    "image": "/media/products/km-70.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/kitchen-accessories/red-tongs/1.webp",
+    "source": "https://dummyjson.com/products/70",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 85,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Kitchen"
+    },
+    "tags": [
+      "Kitchen",
+      "kitchen accessories"
+    ]
+  },
+  {
+    "id": "km-71",
+    "title": "Silver Pot With Glass Cap",
+    "brand": "Kova selection",
+    "department": "Kitchen",
+    "type": "kitchen accessories",
+    "description": "The Silver Pot with Glass Cap is a stylish and functional cookware item for boiling, simmering, and preparing delicious meals. Its glass cap allows you to monitor cooking progress.",
+    "image": "/media/products/km-71.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/kitchen-accessories/silver-pot-with-glass-cap/1.webp",
+    "source": "https://dummyjson.com/products/71",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 480,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Kitchen"
+    },
+    "tags": [
+      "Kitchen",
+      "kitchen accessories"
+    ]
+  },
+  {
+    "id": "km-72",
+    "title": "Slotted Turner",
+    "brand": "Kova selection",
+    "department": "Kitchen",
+    "type": "kitchen accessories",
+    "description": "The Slotted Turner is a kitchen utensil designed for flipping and turning food items. Its slotted design allows excess liquid to drain, making it ideal for frying and sautéing.",
+    "image": "/media/products/km-72.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/kitchen-accessories/slotted-turner/1.webp",
+    "source": "https://dummyjson.com/products/72",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 110,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Kitchen"
+    },
+    "tags": [
+      "Kitchen",
+      "kitchen accessories"
+    ]
+  },
+  {
+    "id": "km-73",
+    "title": "Spice Rack",
+    "brand": "Kova selection",
+    "department": "Kitchen",
+    "type": "kitchen accessories",
+    "description": "The Spice Rack is a convenient organizer for your spices and seasonings. Keep your kitchen essentials within reach and neatly arranged with this stylish spice rack.",
+    "image": "/media/products/km-73.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/kitchen-accessories/spice-rack/1.webp",
+    "source": "https://dummyjson.com/products/73",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 240,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Kitchen"
+    },
+    "tags": [
+      "Kitchen",
+      "kitchen accessories"
+    ]
+  },
+  {
+    "id": "km-74",
+    "title": "Spoon",
+    "brand": "Kova selection",
+    "department": "Kitchen",
+    "type": "kitchen accessories",
+    "description": "The Spoon is a versatile kitchen utensil for stirring, serving, and tasting. Its ergonomic design and durable construction make it an essential tool for every kitchen.",
+    "image": "/media/products/km-74.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/kitchen-accessories/spoon/1.webp",
+    "source": "https://dummyjson.com/products/74",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 60,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Kitchen"
+    },
+    "tags": [
+      "Kitchen",
+      "kitchen accessories"
+    ]
+  },
+  {
+    "id": "km-75",
+    "title": "Tray",
+    "brand": "Kova selection",
+    "department": "Kitchen",
+    "type": "kitchen accessories",
+    "description": "The Tray is a functional and decorative item for serving snacks, appetizers, or drinks. Its stylish design makes it a versatile accessory for entertaining guests.",
+    "image": "/media/products/km-75.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/kitchen-accessories/tray/1.webp",
+    "source": "https://dummyjson.com/products/75",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 205,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Kitchen"
+    },
+    "tags": [
+      "Kitchen",
+      "kitchen accessories"
+    ]
+  },
+  {
+    "id": "km-76",
+    "title": "Wooden Rolling Pin",
+    "brand": "Kova selection",
+    "department": "Kitchen",
+    "type": "kitchen accessories",
+    "description": "The Wooden Rolling Pin is a classic kitchen tool for rolling out dough for baking. Its smooth surface and sturdy handles make it easy to achieve uniform thickness.",
+    "image": "/media/products/km-76.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/kitchen-accessories/wooden-rolling-pin/1.webp",
+    "source": "https://dummyjson.com/products/76",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 145,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Kitchen"
+    },
+    "tags": [
+      "Kitchen",
+      "kitchen accessories"
+    ]
+  },
+  {
+    "id": "km-77",
+    "title": "Yellow Peeler",
+    "brand": "Kova selection",
+    "department": "Kitchen",
+    "type": "kitchen accessories",
+    "description": "The Yellow Peeler is a handy tool for peeling fruits and vegetables with ease. Its bright yellow color adds a cheerful touch to your kitchen gadgets.",
+    "image": "/media/products/km-77.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/kitchen-accessories/yellow-peeler/1.webp",
+    "source": "https://dummyjson.com/products/77",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 70,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Kitchen"
+    },
+    "tags": [
+      "Kitchen",
+      "kitchen accessories"
+    ]
+  },
+  {
+    "id": "km-78",
+    "title": "Apple MacBook Pro 14 Inch Space Grey",
+    "brand": "Apple",
+    "department": "Computers",
+    "type": "laptops",
+    "description": "The MacBook Pro 14 Inch in Space Grey is a powerful and sleek laptop, featuring Apple's M1 Pro chip for exceptional performance and a stunning Retina display.",
+    "image": "/media/products/km-78.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/1.webp",
+    "source": "https://dummyjson.com/products/78",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 24000,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Computers"
+    },
+    "tags": [
+      "Computers",
+      "laptops"
+    ]
+  },
+  {
+    "id": "km-79",
+    "title": "Asus Zenbook Pro Dual Screen Laptop",
+    "brand": "Asus",
+    "department": "Computers",
+    "type": "laptops",
+    "description": "The Asus Zenbook Pro Dual Screen Laptop is a high-performance device with dual screens, providing productivity and versatility for creative professionals.",
+    "image": "/media/products/km-79.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/laptops/asus-zenbook-pro-dual-screen-laptop/1.webp",
+    "source": "https://dummyjson.com/products/79",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 21600,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Computers"
+    },
+    "tags": [
+      "Computers",
+      "laptops"
+    ]
+  },
+  {
+    "id": "km-80",
+    "title": "Huawei Matebook X Pro",
+    "brand": "Huawei",
+    "department": "Computers",
+    "type": "laptops",
+    "description": "The Huawei Matebook X Pro is a slim and stylish laptop with a high-resolution touchscreen display, offering a premium experience for users on the go.",
+    "image": "/media/products/km-80.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/1.webp",
+    "source": "https://dummyjson.com/products/80",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 16800,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Computers"
+    },
+    "tags": [
+      "Computers",
+      "laptops"
+    ]
+  },
+  {
+    "id": "km-81",
+    "title": "Lenovo Yoga 920",
+    "brand": "Lenovo",
+    "department": "Computers",
+    "type": "laptops",
+    "description": "The Lenovo Yoga 920 is a 2-in-1 convertible laptop with a flexible hinge, allowing you to use it as a laptop or tablet, offering versatility and portability.",
+    "image": "/media/products/km-81.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/1.webp",
+    "source": "https://dummyjson.com/products/81",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 13200,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Computers"
+    },
+    "tags": [
+      "Computers",
+      "laptops"
+    ]
+  },
+  {
+    "id": "km-82",
+    "title": "New DELL XPS 13 9300 Laptop",
+    "brand": "Dell",
+    "department": "Computers",
+    "type": "laptops",
+    "description": "The New DELL XPS 13 9300 Laptop is a compact and powerful device, featuring a virtually borderless InfinityEdge display and high-end performance for various tasks.",
+    "image": "/media/products/km-82.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/1.webp",
+    "source": "https://dummyjson.com/products/82",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 18000,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Computers"
+    },
+    "tags": [
+      "Computers",
+      "laptops"
+    ]
+  },
+  {
+    "id": "km-83",
+    "title": "Blue & Black Check Shirt",
+    "brand": "Fashion Trends",
+    "department": "Men",
+    "type": "mens shirts",
+    "description": "The Blue & Black Check Shirt is a stylish and comfortable men's shirt featuring a classic check pattern. Made from high-quality fabric, it's suitable for both casual and semi-formal occasions.",
+    "image": "/media/products/km-83.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/mens-shirts/blue-&-black-check-shirt/1.webp",
+    "source": "https://dummyjson.com/products/83",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 360,
+    "options": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "specs": {
+      "Department": "Men"
+    },
+    "tags": [
+      "Men",
+      "mens shirts"
+    ]
+  },
+  {
+    "id": "km-84",
+    "title": "Gigabyte Aorus Men Tshirt",
+    "brand": "Gigabyte",
+    "department": "Men",
+    "type": "mens shirts",
+    "description": "The Gigabyte Aorus Men Tshirt is a cool and casual shirt for gaming enthusiasts. With the Aorus logo and sleek design, it's perfect for expressing your gaming style.",
+    "image": "/media/products/km-84.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/mens-shirts/gigabyte-aorus-men-tshirt/1.webp",
+    "source": "https://dummyjson.com/products/84",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 300,
+    "options": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "specs": {
+      "Department": "Men"
+    },
+    "tags": [
+      "Men",
+      "mens shirts"
+    ]
+  },
+  {
+    "id": "km-85",
+    "title": "Man Plaid Shirt",
+    "brand": "Classic Wear",
+    "department": "Men",
+    "type": "mens shirts",
+    "description": "The Man Plaid Shirt is a timeless and versatile men's shirt with a classic plaid pattern. Its comfortable fit and casual style make it a wardrobe essential for various occasions.",
+    "image": "/media/products/km-85.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/mens-shirts/man-plaid-shirt/1.webp",
+    "source": "https://dummyjson.com/products/85",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 420,
+    "options": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "specs": {
+      "Department": "Men"
+    },
+    "tags": [
+      "Men",
+      "mens shirts"
+    ]
+  },
+  {
+    "id": "km-86",
+    "title": "Man Short Sleeve Shirt",
+    "brand": "Casual Comfort",
+    "department": "Men",
+    "type": "mens shirts",
+    "description": "The Man Short Sleeve Shirt is a breezy and stylish option for warm days. With a comfortable fit and short sleeves, it's perfect for a laid-back yet polished look.",
+    "image": "/media/products/km-86.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/mens-shirts/man-short-sleeve-shirt/1.webp",
+    "source": "https://dummyjson.com/products/86",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 240,
+    "options": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "specs": {
+      "Department": "Men"
+    },
+    "tags": [
+      "Men",
+      "mens shirts"
+    ]
+  },
+  {
+    "id": "km-87",
+    "title": "Men Check Shirt",
+    "brand": "Urban Chic",
+    "department": "Men",
+    "type": "mens shirts",
+    "description": "The Men Check Shirt is a classic and versatile shirt featuring a stylish check pattern. Suitable for various occasions, it adds a smart and polished touch to your wardrobe.",
+    "image": "/media/products/km-87.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/mens-shirts/men-check-shirt/1.webp",
+    "source": "https://dummyjson.com/products/87",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 335,
+    "options": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "specs": {
+      "Department": "Men"
+    },
+    "tags": [
+      "Men",
+      "mens shirts"
+    ]
+  },
+  {
+    "id": "km-88",
+    "title": "Nike Air Jordan 1 Red And Black",
+    "brand": "Nike",
+    "department": "Footwear",
+    "type": "mens shoes",
+    "description": "The Nike Air Jordan 1 in Red and Black is an iconic basketball sneaker known for its stylish design and high-performance features, making it a favorite among sneaker enthusiasts and athletes.",
+    "image": "/media/products/km-88.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/1.webp",
+    "source": "https://dummyjson.com/products/88",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 1800,
+    "options": [
+      "EU 38",
+      "EU 39",
+      "EU 40",
+      "EU 41",
+      "EU 42"
+    ],
+    "specs": {
+      "Department": "Footwear"
+    },
+    "tags": [
+      "Footwear",
+      "mens shoes"
+    ]
+  },
+  {
+    "id": "km-89",
+    "title": "Nike Baseball Cleats",
+    "brand": "Nike",
+    "department": "Footwear",
+    "type": "mens shoes",
+    "description": "Nike Baseball Cleats are designed for maximum traction and performance on the baseball field. They provide stability and support for players during games and practices.",
+    "image": "/media/products/km-89.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-baseball-cleats/1.webp",
+    "source": "https://dummyjson.com/products/89",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 960,
+    "options": [
+      "EU 38",
+      "EU 39",
+      "EU 40",
+      "EU 41",
+      "EU 42"
+    ],
+    "specs": {
+      "Department": "Footwear"
+    },
+    "tags": [
+      "Footwear",
+      "mens shoes"
+    ]
+  },
+  {
+    "id": "km-90",
+    "title": "Puma Future Rider Trainers",
+    "brand": "Puma",
+    "department": "Footwear",
+    "type": "mens shoes",
+    "description": "The Puma Future Rider Trainers offer a blend of retro style and modern comfort. Perfect for casual wear, these trainers provide a fashionable and comfortable option for everyday use.",
+    "image": "/media/products/km-90.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/mens-shoes/puma-future-rider-trainers/1.webp",
+    "source": "https://dummyjson.com/products/90",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 1080,
+    "options": [
+      "EU 38",
+      "EU 39",
+      "EU 40",
+      "EU 41",
+      "EU 42"
+    ],
+    "specs": {
+      "Department": "Footwear"
+    },
+    "tags": [
+      "Footwear",
+      "mens shoes"
+    ]
+  },
+  {
+    "id": "km-91",
+    "title": "Sports Sneakers Off White & Red",
+    "brand": "Off White",
+    "department": "Footwear",
+    "type": "mens shoes",
+    "description": "The Sports Sneakers in Off White and Red combine style and functionality, making them a fashionable choice for sports enthusiasts. The red and off-white color combination adds a bold and energetic touch.",
+    "image": "/media/products/km-91.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/1.webp",
+    "source": "https://dummyjson.com/products/91",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 1440,
+    "options": [
+      "EU 38",
+      "EU 39",
+      "EU 40",
+      "EU 41",
+      "EU 42"
+    ],
+    "specs": {
+      "Department": "Footwear"
+    },
+    "tags": [
+      "Footwear",
+      "mens shoes"
+    ]
+  },
+  {
+    "id": "km-93",
+    "title": "Brown Leather Belt Watch",
+    "brand": "Fashion Timepieces",
+    "department": "Watches",
+    "type": "mens watches",
+    "description": "The Brown Leather Belt Watch is a stylish timepiece with a classic design. Featuring a genuine leather strap and a sleek dial, it adds a touch of sophistication to your look.",
+    "image": "/media/products/km-93.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/1.webp",
+    "source": "https://dummyjson.com/products/93",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 1080,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Watches"
+    },
+    "tags": [
+      "Watches",
+      "mens watches"
+    ]
+  },
+  {
+    "id": "km-94",
+    "title": "Longines Master Collection",
+    "brand": "Longines",
+    "department": "Watches",
+    "type": "mens watches",
+    "description": "The Longines Master Collection is an elegant and refined watch known for its precision and craftsmanship. With a timeless design, it's a symbol of luxury and sophistication.",
+    "image": "/media/products/km-94.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/mens-watches/longines-master-collection/1.webp",
+    "source": "https://dummyjson.com/products/94",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 18000,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Watches"
+    },
+    "tags": [
+      "Watches",
+      "mens watches"
+    ]
+  },
+  {
+    "id": "km-95",
+    "title": "Rolex Cellini Date Black Dial",
+    "brand": "Rolex",
+    "department": "Watches",
+    "type": "mens watches",
+    "description": "The Rolex Cellini Date with Black Dial is a classic and prestigious watch. With a black dial and date complication, it exudes sophistication and is a symbol of Rolex's heritage.",
+    "image": "/media/products/km-95.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-date-black-dial/1.webp",
+    "source": "https://dummyjson.com/products/95",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 108000,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Watches"
+    },
+    "tags": [
+      "Watches",
+      "mens watches"
+    ]
+  },
+  {
+    "id": "km-96",
+    "title": "Rolex Cellini Moonphase",
+    "brand": "Rolex",
+    "department": "Watches",
+    "type": "mens watches",
+    "description": "The Rolex Cellini Moonphase is a masterpiece of horology, featuring a moon phase complication and exquisite design. It reflects Rolex's commitment to precision and elegance.",
+    "image": "/media/products/km-96.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-cellini-moonphase/1.webp",
+    "source": "https://dummyjson.com/products/96",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 156000,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Watches"
+    },
+    "tags": [
+      "Watches",
+      "mens watches"
+    ]
+  },
+  {
+    "id": "km-97",
+    "title": "Rolex Datejust",
+    "brand": "Rolex",
+    "department": "Watches",
+    "type": "mens watches",
+    "description": "The Rolex Datejust is an iconic and versatile timepiece with a date window. Known for its timeless design and reliability, it's a symbol of Rolex's watchmaking excellence.",
+    "image": "/media/products/km-97.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-datejust/1.webp",
+    "source": "https://dummyjson.com/products/97",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 132000,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Watches"
+    },
+    "tags": [
+      "Watches",
+      "mens watches"
+    ]
+  },
+  {
+    "id": "km-98",
+    "title": "Rolex Submariner Watch",
+    "brand": "Rolex",
+    "department": "Watches",
+    "type": "mens watches",
+    "description": "The Rolex Submariner is a legendary dive watch with a rich history. Known for its durability and water resistance, it's a symbol of adventure and exploration.",
+    "image": "/media/products/km-98.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/mens-watches/rolex-submariner-watch/1.webp",
+    "source": "https://dummyjson.com/products/98",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 168000,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Watches"
+    },
+    "tags": [
+      "Watches",
+      "mens watches"
+    ]
+  },
+  {
+    "id": "km-99",
+    "title": "Amazon Echo Plus",
+    "brand": "Amazon",
+    "department": "Audio",
+    "type": "mobile accessories",
+    "description": "The Amazon Echo Plus is a smart speaker with built-in Alexa voice control. It features premium sound quality and serves as a hub for controlling smart home devices.",
+    "image": "/media/products/km-99.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/mobile-accessories/amazon-echo-plus/1.webp",
+    "source": "https://dummyjson.com/products/99",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 1200,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Audio"
+    },
+    "tags": [
+      "Audio",
+      "mobile accessories"
+    ]
+  },
+  {
+    "id": "km-100",
+    "title": "Apple Airpods",
+    "brand": "Apple",
+    "department": "Audio",
+    "type": "mobile accessories",
+    "description": "The Apple Airpods offer a seamless wireless audio experience. With easy pairing, high-quality sound, and Siri integration, they are perfect for on-the-go listening.",
+    "image": "/media/products/km-100.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/1.webp",
+    "source": "https://dummyjson.com/products/100",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 1560,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Audio"
+    },
+    "tags": [
+      "Audio",
+      "mobile accessories"
+    ]
+  },
+  {
+    "id": "km-101",
+    "title": "Apple AirPods Max Silver",
+    "brand": "Apple",
+    "department": "Audio",
+    "type": "mobile accessories",
+    "description": "The Apple AirPods Max in Silver are premium over-ear headphones with high-fidelity audio, adaptive EQ, and active noise cancellation. Experience immersive sound in style.",
+    "image": "/media/products/km-101.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/1.webp",
+    "source": "https://dummyjson.com/products/101",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 6600,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Audio"
+    },
+    "tags": [
+      "Audio",
+      "mobile accessories"
+    ]
+  },
+  {
+    "id": "km-103",
+    "title": "Apple HomePod Mini Cosmic Grey",
+    "brand": "Apple",
+    "department": "Audio",
+    "type": "mobile accessories",
+    "description": "The Apple HomePod Mini in Cosmic Grey is a compact smart speaker that delivers impressive audio and integrates seamlessly with the Apple ecosystem for a smart home experience.",
+    "image": "/media/products/km-103.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-homepod-mini-cosmic-grey/1.webp",
+    "source": "https://dummyjson.com/products/103",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 1200,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Audio"
+    },
+    "tags": [
+      "Audio",
+      "mobile accessories"
+    ]
+  },
+  {
+    "id": "km-104",
+    "title": "Apple iPhone Charger",
+    "brand": "Apple",
+    "department": "Mobile accessories",
+    "type": "mobile accessories",
+    "description": "The Apple iPhone Charger is a high-quality charger designed for fast and efficient charging of your iPhone. Ensure your device stays powered up and ready to go.",
+    "image": "/media/products/km-104.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-iphone-charger/1.webp",
+    "source": "https://dummyjson.com/products/104",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 240,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Mobile accessories"
+    },
+    "tags": [
+      "Mobile accessories",
+      "mobile accessories"
+    ]
+  },
+  {
+    "id": "km-105",
+    "title": "Apple MagSafe Battery Pack",
+    "brand": "Apple",
+    "department": "Mobile accessories",
+    "type": "mobile accessories",
+    "description": "The Apple MagSafe Battery Pack is a portable and convenient way to add extra battery life to your MagSafe-compatible iPhone. Attach it magnetically for a secure connection.",
+    "image": "/media/products/km-105.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-magsafe-battery-pack/1.webp",
+    "source": "https://dummyjson.com/products/105",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 1200,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Mobile accessories"
+    },
+    "tags": [
+      "Mobile accessories",
+      "mobile accessories"
+    ]
+  },
+  {
+    "id": "km-106",
+    "title": "Apple Watch Series 4 Gold",
+    "brand": "Apple",
+    "department": "Watches",
+    "type": "mobile accessories",
+    "description": "The Apple Watch Series 4 in Gold is a stylish and advanced smartwatch with features like heart rate monitoring, fitness tracking, and a beautiful Retina display.",
+    "image": "/media/products/km-106.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-watch-series-4-gold/1.webp",
+    "source": "https://dummyjson.com/products/106",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 4200,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Watches"
+    },
+    "tags": [
+      "Watches",
+      "mobile accessories"
+    ]
+  },
+  {
+    "id": "km-107",
+    "title": "Beats Flex Wireless Earphones",
+    "brand": "Beats",
+    "department": "Audio",
+    "type": "mobile accessories",
+    "description": "The Beats Flex Wireless Earphones offer a comfortable and versatile audio experience. With magnetic earbuds and up to 12 hours of battery life, they are ideal for everyday use.",
+    "image": "/media/products/km-107.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/mobile-accessories/beats-flex-wireless-earphones/1.webp",
+    "source": "https://dummyjson.com/products/107",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 600,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Audio"
+    },
+    "tags": [
+      "Audio",
+      "mobile accessories"
+    ]
+  },
+  {
+    "id": "km-108",
+    "title": "iPhone 12 Silicone Case with MagSafe Plum",
+    "brand": "Apple",
+    "department": "Mobile accessories",
+    "type": "mobile accessories",
+    "description": "The iPhone 12 Silicone Case with MagSafe in Plum is a stylish and protective case designed for the iPhone 12. It features MagSafe technology for easy attachment of accessories.",
+    "image": "/media/products/km-108.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/mobile-accessories/iphone-12-silicone-case-with-magsafe-plum/1.webp",
+    "source": "https://dummyjson.com/products/108",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 360,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Mobile accessories"
+    },
+    "tags": [
+      "Mobile accessories",
+      "mobile accessories"
+    ]
+  },
+  {
+    "id": "km-109",
+    "title": "Monopod",
+    "brand": "TechGear",
+    "department": "Mobile accessories",
+    "type": "mobile accessories",
+    "description": "The Monopod is a versatile camera accessory for stable and adjustable shooting. Perfect for capturing selfies, group photos, and videos with ease.",
+    "image": "/media/products/km-109.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/mobile-accessories/monopod/1.webp",
+    "source": "https://dummyjson.com/products/109",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 240,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Mobile accessories"
+    },
+    "tags": [
+      "Mobile accessories",
+      "mobile accessories"
+    ]
+  },
+  {
+    "id": "km-110",
+    "title": "Selfie Lamp with iPhone",
+    "brand": "GadgetMaster",
+    "department": "Mobile accessories",
+    "type": "mobile accessories",
+    "description": "The Selfie Lamp with iPhone is a portable and adjustable LED light designed to enhance your selfies and video calls. Attach it to your iPhone for well-lit photos.",
+    "image": "/media/products/km-110.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-lamp-with-iphone/1.webp",
+    "source": "https://dummyjson.com/products/110",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 180,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Mobile accessories"
+    },
+    "tags": [
+      "Mobile accessories",
+      "mobile accessories"
+    ]
+  },
+  {
+    "id": "km-111",
+    "title": "Selfie Stick Monopod",
+    "brand": "SnapTech",
+    "department": "Mobile accessories",
+    "type": "mobile accessories",
+    "description": "The Selfie Stick Monopod is a extendable and foldable device for capturing the perfect selfie or group photo. Compatible with smartphones and cameras.",
+    "image": "/media/products/km-111.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/mobile-accessories/selfie-stick-monopod/1.webp",
+    "source": "https://dummyjson.com/products/111",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 155,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Mobile accessories"
+    },
+    "tags": [
+      "Mobile accessories",
+      "mobile accessories"
+    ]
+  },
+  {
+    "id": "km-112",
+    "title": "TV Studio Camera Pedestal",
+    "brand": "ProVision",
+    "department": "Mobile accessories",
+    "type": "mobile accessories",
+    "description": "The TV Studio Camera Pedestal is a professional-grade camera support system for smooth and precise camera movements in a studio setting. Ideal for broadcast and production.",
+    "image": "/media/products/km-112.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/mobile-accessories/tv-studio-camera-pedestal/1.webp",
+    "source": "https://dummyjson.com/products/112",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 6000,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Mobile accessories"
+    },
+    "tags": [
+      "Mobile accessories",
+      "mobile accessories"
+    ]
+  },
+  {
+    "id": "km-118",
+    "title": "Attitude Super Leaves Hand Soap",
+    "brand": "Attitude",
+    "department": "Bath & body",
+    "type": "skin care",
+    "description": "Attitude Super Leaves Hand Soap is a natural and nourishing hand soap enriched with the goodness of super leaves. It cleanses and moisturizes your hands, leaving them feeling fresh and soft.",
+    "image": "/media/products/km-118.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/skin-care/attitude-super-leaves-hand-soap/1.webp",
+    "source": "https://dummyjson.com/products/118",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 110,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Bath & body"
+    },
+    "tags": [
+      "Bath & body",
+      "skin care"
+    ]
+  },
+  {
+    "id": "km-119",
+    "title": "Olay Ultra Moisture Shea Butter Body Wash",
+    "brand": "Olay",
+    "department": "Bath & body",
+    "type": "skin care",
+    "description": "Olay Ultra Moisture Shea Butter Body Wash is a luxurious body wash that hydrates and nourishes your skin with the moisturizing power of shea butter. Enjoy a rich lather and silky-smooth skin.",
+    "image": "/media/products/km-119.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/skin-care/olay-ultra-moisture-shea-butter-body-wash/1.webp",
+    "source": "https://dummyjson.com/products/119",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 155,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Bath & body"
+    },
+    "tags": [
+      "Bath & body",
+      "skin care"
+    ]
+  },
+  {
+    "id": "km-120",
+    "title": "Vaseline Men Body and Face Lotion",
+    "brand": "Vaseline",
+    "department": "Bath & body",
+    "type": "skin care",
+    "description": "Vaseline Men Body and Face Lotion is a specially formulated lotion designed to provide long-lasting moisture to men's skin. It absorbs quickly and helps keep the skin hydrated and healthy.",
+    "image": "/media/products/km-120.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/skin-care/vaseline-men-body-and-face-lotion/1.webp",
+    "source": "https://dummyjson.com/products/120",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 120,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Bath & body"
+    },
+    "tags": [
+      "Bath & body",
+      "skin care"
+    ]
+  },
+  {
+    "id": "km-123",
+    "title": "iPhone 13 Pro",
+    "brand": "Apple",
+    "department": "Phones",
+    "type": "smartphones",
+    "description": "The iPhone 13 Pro is a cutting-edge smartphone with a powerful camera system, high-performance chip, and stunning display. It offers advanced features for users who demand top-notch technology.",
+    "image": "/media/products/km-123.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/smartphones/iphone-13-pro/1.webp",
+    "source": "https://dummyjson.com/products/123",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 13200,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Phones"
+    },
+    "tags": [
+      "Phones",
+      "smartphones"
+    ]
+  },
+  {
+    "id": "km-124",
+    "title": "iPhone X",
+    "brand": "Apple",
+    "department": "Phones",
+    "type": "smartphones",
+    "description": "The iPhone X is a flagship smartphone featuring a bezel-less OLED display, facial recognition technology (Face ID), and impressive performance. It represents a milestone in iPhone design and innovation.",
+    "image": "/media/products/km-124.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/smartphones/iphone-x/1.webp",
+    "source": "https://dummyjson.com/products/124",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 10800,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Phones"
+    },
+    "tags": [
+      "Phones",
+      "smartphones"
+    ]
+  },
+  {
+    "id": "km-125",
+    "title": "Oppo A57",
+    "brand": "Oppo",
+    "department": "Phones",
+    "type": "smartphones",
+    "description": "The Oppo A57 is a mid-range smartphone known for its sleek design and capable features. It offers a balance of performance and affordability, making it a popular choice.",
+    "image": "/media/products/km-125.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/smartphones/oppo-a57/1.webp",
+    "source": "https://dummyjson.com/products/125",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 3000,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Phones"
+    },
+    "tags": [
+      "Phones",
+      "smartphones"
+    ]
+  },
+  {
+    "id": "km-126",
+    "title": "Oppo F19 Pro Plus",
+    "brand": "Oppo",
+    "department": "Phones",
+    "type": "smartphones",
+    "description": "The Oppo F19 Pro Plus is a feature-rich smartphone with a focus on camera capabilities. It boasts advanced photography features and a powerful performance for a premium user experience.",
+    "image": "/media/products/km-126.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/smartphones/oppo-f19-pro-plus/1.webp",
+    "source": "https://dummyjson.com/products/126",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 4800,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Phones"
+    },
+    "tags": [
+      "Phones",
+      "smartphones"
+    ]
+  },
+  {
+    "id": "km-127",
+    "title": "Oppo K1",
+    "brand": "Oppo",
+    "department": "Phones",
+    "type": "smartphones",
+    "description": "The Oppo K1 series offers a range of smartphones with various features and specifications. Known for their stylish design and reliable performance, the Oppo K1 series caters to diverse user preferences.",
+    "image": "/media/products/km-127.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/smartphones/oppo-k1/1.webp",
+    "source": "https://dummyjson.com/products/127",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 3600,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Phones"
+    },
+    "tags": [
+      "Phones",
+      "smartphones"
+    ]
+  },
+  {
+    "id": "km-128",
+    "title": "Realme C35",
+    "brand": "Realme",
+    "department": "Phones",
+    "type": "smartphones",
+    "description": "The Realme C35 is a budget-friendly smartphone with a focus on providing essential features for everyday use. It offers a reliable performance and user-friendly experience.",
+    "image": "/media/products/km-128.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/smartphones/realme-c35/1.webp",
+    "source": "https://dummyjson.com/products/128",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 1800,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Phones"
+    },
+    "tags": [
+      "Phones",
+      "smartphones"
+    ]
+  },
+  {
+    "id": "km-129",
+    "title": "Realme X",
+    "brand": "Realme",
+    "department": "Phones",
+    "type": "smartphones",
+    "description": "The Realme X is a mid-range smartphone known for its sleek design and impressive display. It offers a good balance of performance and camera capabilities for users seeking a quality device.",
+    "image": "/media/products/km-129.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/smartphones/realme-x/1.webp",
+    "source": "https://dummyjson.com/products/129",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 3600,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Phones"
+    },
+    "tags": [
+      "Phones",
+      "smartphones"
+    ]
+  },
+  {
+    "id": "km-130",
+    "title": "Realme XT",
+    "brand": "Realme",
+    "department": "Phones",
+    "type": "smartphones",
+    "description": "The Realme XT is a feature-rich smartphone with a focus on camera technology. It comes equipped with advanced camera sensors, delivering high-quality photos and videos for photography enthusiasts.",
+    "image": "/media/products/km-130.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/smartphones/realme-xt/1.webp",
+    "source": "https://dummyjson.com/products/130",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 4200,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Phones"
+    },
+    "tags": [
+      "Phones",
+      "smartphones"
+    ]
+  },
+  {
+    "id": "km-131",
+    "title": "Samsung Galaxy S7",
+    "brand": "Samsung",
+    "department": "Phones",
+    "type": "smartphones",
+    "description": "The Samsung Galaxy S7 is a flagship smartphone known for its sleek design and advanced features. It features a high-resolution display, powerful camera, and robust performance.",
+    "image": "/media/products/km-131.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s7/1.webp",
+    "source": "https://dummyjson.com/products/131",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 3600,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Phones"
+    },
+    "tags": [
+      "Phones",
+      "smartphones"
+    ]
+  },
+  {
+    "id": "km-132",
+    "title": "Samsung Galaxy S8",
+    "brand": "Samsung",
+    "department": "Phones",
+    "type": "smartphones",
+    "description": "The Samsung Galaxy S8 is a premium smartphone with an Infinity Display, offering a stunning visual experience. It boasts advanced camera capabilities and cutting-edge technology.",
+    "image": "/media/products/km-132.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s8/1.webp",
+    "source": "https://dummyjson.com/products/132",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 6000,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Phones"
+    },
+    "tags": [
+      "Phones",
+      "smartphones"
+    ]
+  },
+  {
+    "id": "km-133",
+    "title": "Samsung Galaxy S10",
+    "brand": "Samsung",
+    "department": "Phones",
+    "type": "smartphones",
+    "description": "The Samsung Galaxy S10 is a flagship device featuring a dynamic AMOLED display, versatile camera system, and powerful performance. It represents innovation and excellence in smartphone technology.",
+    "image": "/media/products/km-133.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/smartphones/samsung-galaxy-s10/1.webp",
+    "source": "https://dummyjson.com/products/133",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 8400,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Phones"
+    },
+    "tags": [
+      "Phones",
+      "smartphones"
+    ]
+  },
+  {
+    "id": "km-134",
+    "title": "Vivo S1",
+    "brand": "Vivo",
+    "department": "Phones",
+    "type": "smartphones",
+    "description": "The Vivo S1 is a stylish and mid-range smartphone offering a blend of design and performance. It features a vibrant display, capable camera system, and reliable functionality.",
+    "image": "/media/products/km-134.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/smartphones/vivo-s1/1.webp",
+    "source": "https://dummyjson.com/products/134",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 3000,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Phones"
+    },
+    "tags": [
+      "Phones",
+      "smartphones"
+    ]
+  },
+  {
+    "id": "km-135",
+    "title": "Vivo V9",
+    "brand": "Vivo",
+    "department": "Phones",
+    "type": "smartphones",
+    "description": "The Vivo V9 is a smartphone known for its sleek design and emphasis on capturing high-quality selfies. It features a notch display, dual-camera setup, and a modern design.",
+    "image": "/media/products/km-135.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/smartphones/vivo-v9/1.webp",
+    "source": "https://dummyjson.com/products/135",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 3600,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Phones"
+    },
+    "tags": [
+      "Phones",
+      "smartphones"
+    ]
+  },
+  {
+    "id": "km-136",
+    "title": "Vivo X21",
+    "brand": "Vivo",
+    "department": "Phones",
+    "type": "smartphones",
+    "description": "The Vivo X21 is a premium smartphone with a focus on cutting-edge technology. It features an in-display fingerprint sensor, a high-resolution display, and advanced camera capabilities.",
+    "image": "/media/products/km-136.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/smartphones/vivo-x21/1.webp",
+    "source": "https://dummyjson.com/products/136",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 6000,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Phones"
+    },
+    "tags": [
+      "Phones",
+      "smartphones"
+    ]
+  },
+  {
+    "id": "km-137",
+    "title": "American Football",
+    "brand": "Kova selection",
+    "department": "Sport & fitness",
+    "type": "sports accessories",
+    "description": "The American Football is a classic ball used in American football games. It is designed for throwing and catching, making it an essential piece of equipment for the sport.",
+    "image": "/media/products/km-137.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/sports-accessories/american-football/1.webp",
+    "source": "https://dummyjson.com/products/137",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 240,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Sport & fitness"
+    },
+    "tags": [
+      "Sport & fitness",
+      "sports accessories"
+    ]
+  },
+  {
+    "id": "km-138",
+    "title": "Baseball Ball",
+    "brand": "Kova selection",
+    "department": "Sport & fitness",
+    "type": "sports accessories",
+    "description": "The Baseball Ball is a standard baseball used in baseball games. It features a durable leather cover and is designed for pitching, hitting, and fielding in the game of baseball.",
+    "image": "/media/products/km-138.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/sports-accessories/baseball-ball/1.webp",
+    "source": "https://dummyjson.com/products/138",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 110,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Sport & fitness"
+    },
+    "tags": [
+      "Sport & fitness",
+      "sports accessories"
+    ]
+  },
+  {
+    "id": "km-139",
+    "title": "Baseball Glove",
+    "brand": "Kova selection",
+    "department": "Sport & fitness",
+    "type": "sports accessories",
+    "description": "The Baseball Glove is a protective glove worn by baseball players. It is designed to catch and field the baseball, providing players with comfort and control during the game.",
+    "image": "/media/products/km-139.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/sports-accessories/baseball-glove/1.webp",
+    "source": "https://dummyjson.com/products/139",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 300,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Sport & fitness"
+    },
+    "tags": [
+      "Sport & fitness",
+      "sports accessories"
+    ]
+  },
+  {
+    "id": "km-140",
+    "title": "Basketball",
+    "brand": "Kova selection",
+    "department": "Sport & fitness",
+    "type": "sports accessories",
+    "description": "The Basketball is a standard ball used in basketball games. It is designed for dribbling, shooting, and passing in the game of basketball, suitable for both indoor and outdoor play.",
+    "image": "/media/products/km-140.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/sports-accessories/basketball/1.webp",
+    "source": "https://dummyjson.com/products/140",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 180,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Sport & fitness"
+    },
+    "tags": [
+      "Sport & fitness",
+      "sports accessories"
+    ]
+  },
+  {
+    "id": "km-141",
+    "title": "Basketball Rim",
+    "brand": "Kova selection",
+    "department": "Sport & fitness",
+    "type": "sports accessories",
+    "description": "The Basketball Rim is a sturdy hoop and net assembly mounted on a basketball backboard. It provides a target for shooting and scoring in the game of basketball.",
+    "image": "/media/products/km-141.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/sports-accessories/basketball-rim/1.webp",
+    "source": "https://dummyjson.com/products/141",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 480,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Sport & fitness"
+    },
+    "tags": [
+      "Sport & fitness",
+      "sports accessories"
+    ]
+  },
+  {
+    "id": "km-142",
+    "title": "Cricket Ball",
+    "brand": "Kova selection",
+    "department": "Sport & fitness",
+    "type": "sports accessories",
+    "description": "The Cricket Ball is a hard leather ball used in the sport of cricket. It is bowled and batted in the game, and its hardness and seam contribute to the dynamics of cricket play.",
+    "image": "/media/products/km-142.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-ball/1.webp",
+    "source": "https://dummyjson.com/products/142",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 155,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Sport & fitness"
+    },
+    "tags": [
+      "Sport & fitness",
+      "sports accessories"
+    ]
+  },
+  {
+    "id": "km-143",
+    "title": "Cricket Bat",
+    "brand": "Kova selection",
+    "department": "Sport & fitness",
+    "type": "sports accessories",
+    "description": "The Cricket Bat is an essential piece of cricket equipment used by batsmen to hit the cricket ball. It is made of wood and comes in various sizes and designs.",
+    "image": "/media/products/km-143.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-bat/1.webp",
+    "source": "https://dummyjson.com/products/143",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 360,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Sport & fitness"
+    },
+    "tags": [
+      "Sport & fitness",
+      "sports accessories"
+    ]
+  },
+  {
+    "id": "km-144",
+    "title": "Cricket Helmet",
+    "brand": "Kova selection",
+    "department": "Sport & fitness",
+    "type": "sports accessories",
+    "description": "The Cricket Helmet is a protective headgear worn by cricket players, especially batsmen and wicketkeepers. It provides protection against fast bowling and bouncers.",
+    "image": "/media/products/km-144.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-helmet/1.webp",
+    "source": "https://dummyjson.com/products/144",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 540,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Sport & fitness"
+    },
+    "tags": [
+      "Sport & fitness",
+      "sports accessories"
+    ]
+  },
+  {
+    "id": "km-145",
+    "title": "Cricket Wicket",
+    "brand": "Kova selection",
+    "department": "Sport & fitness",
+    "type": "sports accessories",
+    "description": "The Cricket Wicket is a set of three stumps and two bails, forming a wicket used in the sport of cricket. Batsmen aim to protect the wicket while scoring runs.",
+    "image": "/media/products/km-145.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-wicket/1.webp",
+    "source": "https://dummyjson.com/products/145",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 360,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Sport & fitness"
+    },
+    "tags": [
+      "Sport & fitness",
+      "sports accessories"
+    ]
+  },
+  {
+    "id": "km-146",
+    "title": "Feather Shuttlecock",
+    "brand": "Kova selection",
+    "department": "Sport & fitness",
+    "type": "sports accessories",
+    "description": "The Feather Shuttlecock is used in the sport of badminton. It features natural feathers and is designed for high-speed play, providing stability and accuracy during matches.",
+    "image": "/media/products/km-146.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/sports-accessories/feather-shuttlecock/1.webp",
+    "source": "https://dummyjson.com/products/146",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 70,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Sport & fitness"
+    },
+    "tags": [
+      "Sport & fitness",
+      "sports accessories"
+    ]
+  },
+  {
+    "id": "km-147",
+    "title": "Football",
+    "brand": "Kova selection",
+    "department": "Sport & fitness",
+    "type": "sports accessories",
+    "description": "The Football, also known as a soccer ball, is the standard ball used in the sport of football (soccer). It is designed for kicking and passing in the game.",
+    "image": "/media/products/km-147.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/sports-accessories/football/1.webp",
+    "source": "https://dummyjson.com/products/147",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 215,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Sport & fitness"
+    },
+    "tags": [
+      "Sport & fitness",
+      "sports accessories"
+    ]
+  },
+  {
+    "id": "km-148",
+    "title": "Golf Ball",
+    "brand": "Kova selection",
+    "department": "Sport & fitness",
+    "type": "sports accessories",
+    "description": "The Golf Ball is a small ball used in the sport of golf. It features dimples on its surface, providing aerodynamic lift and distance when struck by a golf club.",
+    "image": "/media/products/km-148.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/sports-accessories/golf-ball/1.webp",
+    "source": "https://dummyjson.com/products/148",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 120,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Sport & fitness"
+    },
+    "tags": [
+      "Sport & fitness",
+      "sports accessories"
+    ]
+  },
+  {
+    "id": "km-149",
+    "title": "Iron Golf",
+    "brand": "Kova selection",
+    "department": "Sport & fitness",
+    "type": "sports accessories",
+    "description": "The Iron Golf is a type of golf club designed for various golf shots. It features a solid metal head and is used for approach shots, chipping, and other golfing techniques.",
+    "image": "/media/products/km-149.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/sports-accessories/iron-golf/1.webp",
+    "source": "https://dummyjson.com/products/149",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 600,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Sport & fitness"
+    },
+    "tags": [
+      "Sport & fitness",
+      "sports accessories"
+    ]
+  },
+  {
+    "id": "km-150",
+    "title": "Metal Baseball Bat",
+    "brand": "Kova selection",
+    "department": "Sport & fitness",
+    "type": "sports accessories",
+    "description": "The Metal Baseball Bat is a durable and lightweight baseball bat made from metal alloys. It is commonly used in baseball games for hitting and batting practice.",
+    "image": "/media/products/km-150.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/sports-accessories/metal-baseball-bat/1.webp",
+    "source": "https://dummyjson.com/products/150",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 360,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Sport & fitness"
+    },
+    "tags": [
+      "Sport & fitness",
+      "sports accessories"
+    ]
+  },
+  {
+    "id": "km-151",
+    "title": "Tennis Ball",
+    "brand": "Kova selection",
+    "department": "Sport & fitness",
+    "type": "sports accessories",
+    "description": "The Tennis Ball is a standard ball used in the sport of tennis. It is designed for bouncing and hitting with tennis rackets during matches or practice sessions.",
+    "image": "/media/products/km-151.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/sports-accessories/tennis-ball/1.webp",
+    "source": "https://dummyjson.com/products/151",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 85,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Sport & fitness"
+    },
+    "tags": [
+      "Sport & fitness",
+      "sports accessories"
+    ]
+  },
+  {
+    "id": "km-152",
+    "title": "Tennis Racket",
+    "brand": "Kova selection",
+    "department": "Sport & fitness",
+    "type": "sports accessories",
+    "description": "The Tennis Racket is an essential piece of equipment used in the sport of tennis. It features a frame with strings and a grip, allowing players to hit the tennis ball.",
+    "image": "/media/products/km-152.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/sports-accessories/tennis-racket/1.webp",
+    "source": "https://dummyjson.com/products/152",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 600,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Sport & fitness"
+    },
+    "tags": [
+      "Sport & fitness",
+      "sports accessories"
+    ]
+  },
+  {
+    "id": "km-153",
+    "title": "Volleyball",
+    "brand": "Kova selection",
+    "department": "Sport & fitness",
+    "type": "sports accessories",
+    "description": "The Volleyball is a standard ball used in the sport of volleyball. It is designed for passing, setting, and spiking over the net during volleyball matches.",
+    "image": "/media/products/km-153.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/sports-accessories/volleyball/1.webp",
+    "source": "https://dummyjson.com/products/153",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 145,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Sport & fitness"
+    },
+    "tags": [
+      "Sport & fitness",
+      "sports accessories"
+    ]
+  },
+  {
+    "id": "km-154",
+    "title": "Black Sun Glasses",
+    "brand": "Fashion Shades",
+    "department": "Eyewear",
+    "type": "sunglasses",
+    "description": "The Black Sun Glasses are a classic and stylish choice, featuring a sleek black frame and tinted lenses. They provide both UV protection and a fashionable look.",
+    "image": "/media/products/km-154.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/1.webp",
+    "source": "https://dummyjson.com/products/154",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 360,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Eyewear"
+    },
+    "tags": [
+      "Eyewear",
+      "sunglasses"
+    ]
+  },
+  {
+    "id": "km-155",
+    "title": "Classic Sun Glasses",
+    "brand": "Fashion Shades",
+    "department": "Eyewear",
+    "type": "sunglasses",
+    "description": "The Classic Sun Glasses offer a timeless design with a neutral frame and UV-protected lenses. These sunglasses are versatile and suitable for various occasions.",
+    "image": "/media/products/km-155.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/sunglasses/classic-sun-glasses/1.webp",
+    "source": "https://dummyjson.com/products/155",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 300,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Eyewear"
+    },
+    "tags": [
+      "Eyewear",
+      "sunglasses"
+    ]
+  },
+  {
+    "id": "km-156",
+    "title": "Green and Black Glasses",
+    "brand": "Fashion Shades",
+    "department": "Eyewear",
+    "type": "sunglasses",
+    "description": "The Green and Black Glasses feature a bold combination of green and black colors, adding a touch of vibrancy to your eyewear collection. They are both stylish and eye-catching.",
+    "image": "/media/products/km-156.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/sunglasses/green-and-black-glasses/1.webp",
+    "source": "https://dummyjson.com/products/156",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 420,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Eyewear"
+    },
+    "tags": [
+      "Eyewear",
+      "sunglasses"
+    ]
+  },
+  {
+    "id": "km-157",
+    "title": "Party Glasses",
+    "brand": "Fashion Fun",
+    "department": "Eyewear",
+    "type": "sunglasses",
+    "description": "The Party Glasses are designed to add flair to your party outfit. With unique shapes or colorful frames, they're perfect for adding a playful touch to your look during celebrations.",
+    "image": "/media/products/km-157.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/sunglasses/party-glasses/1.webp",
+    "source": "https://dummyjson.com/products/157",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 240,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Eyewear"
+    },
+    "tags": [
+      "Eyewear",
+      "sunglasses"
+    ]
+  },
+  {
+    "id": "km-158",
+    "title": "Sunglasses",
+    "brand": "Fashion Shades",
+    "department": "Eyewear",
+    "type": "sunglasses",
+    "description": "The Sunglasses offer a classic and simple design with a focus on functionality. These sunglasses provide essential UV protection while maintaining a timeless look.",
+    "image": "/media/products/km-158.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/sunglasses/sunglasses/1.webp",
+    "source": "https://dummyjson.com/products/158",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 275,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Eyewear"
+    },
+    "tags": [
+      "Eyewear",
+      "sunglasses"
+    ]
+  },
+  {
+    "id": "km-159",
+    "title": "iPad Mini 2021 Starlight",
+    "brand": "Apple",
+    "department": "Tablets",
+    "type": "tablets",
+    "description": "The iPad Mini 2021 in Starlight is a compact and powerful tablet from Apple. Featuring a stunning Retina display, powerful A-series chip, and a sleek design, it offers a premium tablet experience.",
+    "image": "/media/products/km-159.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/1.webp",
+    "source": "https://dummyjson.com/products/159",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 6000,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Tablets"
+    },
+    "tags": [
+      "Tablets",
+      "tablets"
+    ]
+  },
+  {
+    "id": "km-160",
+    "title": "Samsung Galaxy Tab S8 Plus Grey",
+    "brand": "Samsung",
+    "department": "Tablets",
+    "type": "tablets",
+    "description": "The Samsung Galaxy Tab S8 Plus in Grey is a high-performance Android tablet by Samsung. With a large AMOLED display, powerful processor, and S Pen support, it's ideal for productivity and entertainment.",
+    "image": "/media/products/km-160.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-s8-plus-grey/1.webp",
+    "source": "https://dummyjson.com/products/160",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 7200,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Tablets"
+    },
+    "tags": [
+      "Tablets",
+      "tablets"
+    ]
+  },
+  {
+    "id": "km-161",
+    "title": "Samsung Galaxy Tab White",
+    "brand": "Samsung",
+    "department": "Tablets",
+    "type": "tablets",
+    "description": "The Samsung Galaxy Tab in White is a sleek and versatile Android tablet. With a vibrant display, long-lasting battery, and a range of features, it offers a great user experience for various tasks.",
+    "image": "/media/products/km-161.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/tablets/samsung-galaxy-tab-white/1.webp",
+    "source": "https://dummyjson.com/products/161",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 4200,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Tablets"
+    },
+    "tags": [
+      "Tablets",
+      "tablets"
+    ]
+  },
+  {
+    "id": "km-162",
+    "title": "Blue Frock",
+    "brand": "Kova selection",
+    "department": "Women",
+    "type": "tops",
+    "description": "The Blue Frock is a charming and stylish dress for various occasions. With a vibrant blue color and a comfortable design, it adds a touch of elegance to your wardrobe.",
+    "image": "/media/products/km-162.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/tops/blue-frock/1.webp",
+    "source": "https://dummyjson.com/products/162",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 360,
+    "options": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "specs": {
+      "Department": "Women"
+    },
+    "tags": [
+      "Women",
+      "tops"
+    ]
+  },
+  {
+    "id": "km-163",
+    "title": "Girl Summer Dress",
+    "brand": "Kova selection",
+    "department": "Kids",
+    "type": "tops",
+    "description": "The Girl Summer Dress is a cute and breezy dress designed for warm weather. With playful patterns and lightweight fabric, it's perfect for keeping cool and stylish during the summer.",
+    "image": "/media/products/km-163.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/tops/girl-summer-dress/1.webp",
+    "source": "https://dummyjson.com/products/163",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 240,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Kids"
+    },
+    "tags": [
+      "Kids",
+      "tops"
+    ]
+  },
+  {
+    "id": "km-164",
+    "title": "Gray Dress",
+    "brand": "Kova selection",
+    "department": "Women",
+    "type": "tops",
+    "description": "The Gray Dress is a versatile and chic option for various occasions. With a neutral gray color, it can be dressed up or down, making it a wardrobe staple for any fashion-forward individual.",
+    "image": "/media/products/km-164.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/tops/gray-dress/1.webp",
+    "source": "https://dummyjson.com/products/164",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 420,
+    "options": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "specs": {
+      "Department": "Women"
+    },
+    "tags": [
+      "Women",
+      "tops"
+    ]
+  },
+  {
+    "id": "km-165",
+    "title": "Short Frock",
+    "brand": "Kova selection",
+    "department": "Women",
+    "type": "tops",
+    "description": "The Short Frock is a playful and trendy dress with a shorter length. Ideal for casual outings or special occasions, it combines style and comfort for a fashionable look.",
+    "image": "/media/products/km-165.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/tops/short-frock/1.webp",
+    "source": "https://dummyjson.com/products/165",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 300,
+    "options": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "specs": {
+      "Department": "Women"
+    },
+    "tags": [
+      "Women",
+      "tops"
+    ]
+  },
+  {
+    "id": "km-166",
+    "title": "Tartan Dress",
+    "brand": "Kova selection",
+    "department": "Women",
+    "type": "tops",
+    "description": "The Tartan Dress features a classic tartan pattern, bringing a timeless and sophisticated touch to your wardrobe. Perfect for fall and winter, it adds a hint of traditional charm.",
+    "image": "/media/products/km-166.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/tops/tartan-dress/1.webp",
+    "source": "https://dummyjson.com/products/166",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 480,
+    "options": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "specs": {
+      "Department": "Women"
+    },
+    "tags": [
+      "Women",
+      "tops"
+    ]
+  },
+  {
+    "id": "km-172",
+    "title": "Blue Women's Handbag",
+    "brand": "Fashionista",
+    "department": "Bags",
+    "type": "womens bags",
+    "description": "The Blue Women's Handbag is a stylish and spacious accessory for everyday use. With a vibrant blue color and multiple compartments, it combines fashion and functionality.",
+    "image": "/media/products/km-172.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/womens-bags/blue-women's-handbag/1.webp",
+    "source": "https://dummyjson.com/products/172",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 600,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Bags"
+    },
+    "tags": [
+      "Bags",
+      "womens bags"
+    ]
+  },
+  {
+    "id": "km-173",
+    "title": "Heshe Women's Leather Bag",
+    "brand": "Heshe",
+    "department": "Bags",
+    "type": "womens bags",
+    "description": "The Heshe Women's Leather Bag is a luxurious and high-quality leather bag for the sophisticated woman. With a timeless design and durable craftsmanship, it's a versatile accessory.",
+    "image": "/media/products/km-173.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/womens-bags/heshe-women's-leather-bag/1.webp",
+    "source": "https://dummyjson.com/products/173",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 1560,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Bags"
+    },
+    "tags": [
+      "Bags",
+      "womens bags"
+    ]
+  },
+  {
+    "id": "km-174",
+    "title": "Prada Women Bag",
+    "brand": "Prada",
+    "department": "Bags",
+    "type": "womens bags",
+    "description": "The Prada Women Bag is an iconic designer bag that exudes elegance and luxury. Crafted with precision and featuring the Prada logo, it's a statement piece for fashion enthusiasts.",
+    "image": "/media/products/km-174.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/womens-bags/prada-women-bag/1.webp",
+    "source": "https://dummyjson.com/products/174",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 7200,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Bags"
+    },
+    "tags": [
+      "Bags",
+      "womens bags"
+    ]
+  },
+  {
+    "id": "km-175",
+    "title": "White Faux Leather Backpack",
+    "brand": "Urban Chic",
+    "department": "Bags",
+    "type": "womens bags",
+    "description": "The White Faux Leather Backpack is a trendy and practical backpack for the modern woman. With a sleek white design and ample storage space, it's perfect for both casual and on-the-go styles.",
+    "image": "/media/products/km-175.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/womens-bags/white-faux-leather-backpack/1.webp",
+    "source": "https://dummyjson.com/products/175",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 480,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Bags"
+    },
+    "tags": [
+      "Bags",
+      "womens bags"
+    ]
+  },
+  {
+    "id": "km-176",
+    "title": "Women Handbag Black",
+    "brand": "Elegance Collection",
+    "department": "Bags",
+    "type": "womens bags",
+    "description": "The Women Handbag in Black is a classic and versatile accessory that complements various outfits. With a timeless black color and functional design, it's a must-have in every woman's wardrobe.",
+    "image": "/media/products/km-176.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/womens-bags/women-handbag-black/1.webp",
+    "source": "https://dummyjson.com/products/176",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 720,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Bags"
+    },
+    "tags": [
+      "Bags",
+      "womens bags"
+    ]
+  },
+  {
+    "id": "km-177",
+    "title": "Black Women's Gown",
+    "brand": "Kova selection",
+    "department": "Women",
+    "type": "womens dresses",
+    "description": "The Black Women's Gown is an elegant and timeless evening gown. With a sleek black design, it's perfect for formal events and special occasions, exuding sophistication and style.",
+    "image": "/media/products/km-177.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/womens-dresses/black-women's-gown/1.webp",
+    "source": "https://dummyjson.com/products/177",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 1560,
+    "options": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "specs": {
+      "Department": "Women"
+    },
+    "tags": [
+      "Women",
+      "womens dresses"
+    ]
+  },
+  {
+    "id": "km-178",
+    "title": "Corset Leather With Skirt",
+    "brand": "Kova selection",
+    "department": "Women",
+    "type": "womens dresses",
+    "description": "The Corset Leather With Skirt is a bold and edgy ensemble that combines a stylish corset with a matching skirt. Ideal for fashion-forward individuals, it makes a statement at any event.",
+    "image": "/media/products/km-178.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/womens-dresses/corset-leather-with-skirt/1.webp",
+    "source": "https://dummyjson.com/products/178",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 1080,
+    "options": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "specs": {
+      "Department": "Women"
+    },
+    "tags": [
+      "Women",
+      "womens dresses"
+    ]
+  },
+  {
+    "id": "km-179",
+    "title": "Corset With Black Skirt",
+    "brand": "Kova selection",
+    "department": "Women",
+    "type": "womens dresses",
+    "description": "The Corset With Black Skirt is a chic and versatile outfit that pairs a fashionable corset with a classic black skirt. It offers a trendy and coordinated look for various occasions.",
+    "image": "/media/products/km-179.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/womens-dresses/corset-with-black-skirt/1.webp",
+    "source": "https://dummyjson.com/products/179",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 960,
+    "options": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "specs": {
+      "Department": "Women"
+    },
+    "tags": [
+      "Women",
+      "womens dresses"
+    ]
+  },
+  {
+    "id": "km-180",
+    "title": "Dress Pea",
+    "brand": "Kova selection",
+    "department": "Women",
+    "type": "womens dresses",
+    "description": "The Dress Pea is a stylish and comfortable dress with a pea pattern. Perfect for casual outings, it adds a playful and fun element to your wardrobe, making it a great choice for day-to-day wear.",
+    "image": "/media/products/km-180.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/womens-dresses/dress-pea/1.webp",
+    "source": "https://dummyjson.com/products/180",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 600,
+    "options": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "specs": {
+      "Department": "Women"
+    },
+    "tags": [
+      "Women",
+      "womens dresses"
+    ]
+  },
+  {
+    "id": "km-181",
+    "title": "Marni Red & Black Suit",
+    "brand": "Kova selection",
+    "department": "Women",
+    "type": "womens dresses",
+    "description": "The Marni Red & Black Suit is a sophisticated and fashion-forward suit ensemble. With a combination of red and black tones, it showcases a modern design for a bold and confident look.",
+    "image": "/media/products/km-181.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/womens-dresses/marni-red-&-black-suit/1.webp",
+    "source": "https://dummyjson.com/products/181",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 2160,
+    "options": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "specs": {
+      "Department": "Women"
+    },
+    "tags": [
+      "Women",
+      "womens dresses"
+    ]
+  },
+  {
+    "id": "km-182",
+    "title": "Green Crystal Earring",
+    "brand": "Kova selection",
+    "department": "Jewellery",
+    "type": "womens jewellery",
+    "description": "The Green Crystal Earring is a dazzling accessory that features a vibrant green crystal. With a classic design, it adds a touch of elegance to your ensemble, perfect for formal or special occasions.",
+    "image": "/media/products/km-182.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/womens-jewellery/green-crystal-earring/1.webp",
+    "source": "https://dummyjson.com/products/182",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 360,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Jewellery"
+    },
+    "tags": [
+      "Jewellery",
+      "womens jewellery"
+    ]
+  },
+  {
+    "id": "km-183",
+    "title": "Green Oval Earring",
+    "brand": "Kova selection",
+    "department": "Jewellery",
+    "type": "womens jewellery",
+    "description": "The Green Oval Earring is a stylish and versatile accessory with a unique oval shape. Whether for casual or dressy occasions, its green hue and contemporary design make it a standout piece.",
+    "image": "/media/products/km-183.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/womens-jewellery/green-oval-earring/1.webp",
+    "source": "https://dummyjson.com/products/183",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 300,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Jewellery"
+    },
+    "tags": [
+      "Jewellery",
+      "womens jewellery"
+    ]
+  },
+  {
+    "id": "km-184",
+    "title": "Tropical Earring",
+    "brand": "Kova selection",
+    "department": "Jewellery",
+    "type": "womens jewellery",
+    "description": "The Tropical Earring is a fun and playful accessory inspired by tropical elements. Featuring vibrant colors and a lively design, it's perfect for adding a touch of summer to your look.",
+    "image": "/media/products/km-184.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/womens-jewellery/tropical-earring/1.webp",
+    "source": "https://dummyjson.com/products/184",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 240,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Jewellery"
+    },
+    "tags": [
+      "Jewellery",
+      "womens jewellery"
+    ]
+  },
+  {
+    "id": "km-185",
+    "title": "Black & Brown Slipper",
+    "brand": "Comfort Trends",
+    "department": "Footwear",
+    "type": "womens shoes",
+    "description": "The Black & Brown Slipper is a comfortable and stylish choice for casual wear. Featuring a blend of black and brown colors, it adds a touch of sophistication to your relaxation.",
+    "image": "/media/products/km-185.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/womens-shoes/black-&-brown-slipper/1.webp",
+    "source": "https://dummyjson.com/products/185",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 240,
+    "options": [
+      "EU 38",
+      "EU 39",
+      "EU 40",
+      "EU 41",
+      "EU 42"
+    ],
+    "specs": {
+      "Department": "Footwear"
+    },
+    "tags": [
+      "Footwear",
+      "womens shoes"
+    ]
+  },
+  {
+    "id": "km-186",
+    "title": "Calvin Klein Heel Shoes",
+    "brand": "Calvin Klein",
+    "department": "Footwear",
+    "type": "womens shoes",
+    "description": "Calvin Klein Heel Shoes are elegant and sophisticated, designed for formal occasions. With a classic design and high-quality materials, they complement your stylish ensemble.",
+    "image": "/media/products/km-186.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/womens-shoes/calvin-klein-heel-shoes/1.webp",
+    "source": "https://dummyjson.com/products/186",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 960,
+    "options": [
+      "EU 38",
+      "EU 39",
+      "EU 40",
+      "EU 41",
+      "EU 42"
+    ],
+    "specs": {
+      "Department": "Footwear"
+    },
+    "tags": [
+      "Footwear",
+      "womens shoes"
+    ]
+  },
+  {
+    "id": "km-187",
+    "title": "Golden Shoes Woman",
+    "brand": "Fashion Diva",
+    "department": "Footwear",
+    "type": "womens shoes",
+    "description": "The Golden Shoes for Women are a glamorous choice for special occasions. Featuring a golden hue and stylish design, they add a touch of luxury to your outfit.",
+    "image": "/media/products/km-187.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/womens-shoes/golden-shoes-woman/1.webp",
+    "source": "https://dummyjson.com/products/187",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 600,
+    "options": [
+      "EU 38",
+      "EU 39",
+      "EU 40",
+      "EU 41",
+      "EU 42"
+    ],
+    "specs": {
+      "Department": "Footwear"
+    },
+    "tags": [
+      "Footwear",
+      "womens shoes"
+    ]
+  },
+  {
+    "id": "km-188",
+    "title": "Pampi Shoes",
+    "brand": "Pampi",
+    "department": "Footwear",
+    "type": "womens shoes",
+    "description": "Pampi Shoes offer a blend of comfort and style for everyday use. With a versatile design, they are suitable for various casual occasions, providing a trendy and relaxed look.",
+    "image": "/media/products/km-188.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/womens-shoes/pampi-shoes/1.webp",
+    "source": "https://dummyjson.com/products/188",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 360,
+    "options": [
+      "EU 38",
+      "EU 39",
+      "EU 40",
+      "EU 41",
+      "EU 42"
+    ],
+    "specs": {
+      "Department": "Footwear"
+    },
+    "tags": [
+      "Footwear",
+      "womens shoes"
+    ]
+  },
+  {
+    "id": "km-189",
+    "title": "Red Shoes",
+    "brand": "Fashion Express",
+    "department": "Footwear",
+    "type": "womens shoes",
+    "description": "The Red Shoes make a bold statement with their vibrant red color. Whether for a party or a casual outing, these shoes add a pop of color and style to your wardrobe.",
+    "image": "/media/products/km-189.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/womens-shoes/red-shoes/1.webp",
+    "source": "https://dummyjson.com/products/189",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 420,
+    "options": [
+      "EU 38",
+      "EU 39",
+      "EU 40",
+      "EU 41",
+      "EU 42"
+    ],
+    "specs": {
+      "Department": "Footwear"
+    },
+    "tags": [
+      "Footwear",
+      "womens shoes"
+    ]
+  },
+  {
+    "id": "km-190",
+    "title": "IWC Ingenieur Automatic Steel",
+    "brand": "IWC",
+    "department": "Watches",
+    "type": "womens watches",
+    "description": "The IWC Ingenieur Automatic Steel watch is a durable and sophisticated timepiece. With a stainless steel case and automatic movement, it combines precision and style for watch enthusiasts.",
+    "image": "/media/products/km-190.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/womens-watches/iwc-ingenieur-automatic-steel/1.webp",
+    "source": "https://dummyjson.com/products/190",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 60000,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Watches"
+    },
+    "tags": [
+      "Watches",
+      "womens watches"
+    ]
+  },
+  {
+    "id": "km-191",
+    "title": "Rolex Cellini Moonphase",
+    "brand": "Rolex",
+    "department": "Watches",
+    "type": "womens watches",
+    "description": "The Rolex Cellini Moonphase watch is a masterpiece of horology. Featuring a moon phase complication, it showcases the craftsmanship and elegance that Rolex is renowned for.",
+    "image": "/media/products/km-191.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/womens-watches/rolex-cellini-moonphase/1.webp",
+    "source": "https://dummyjson.com/products/191",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 192000,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Watches"
+    },
+    "tags": [
+      "Watches",
+      "womens watches"
+    ]
+  },
+  {
+    "id": "km-192",
+    "title": "Rolex Datejust Women",
+    "brand": "Rolex",
+    "department": "Watches",
+    "type": "womens watches",
+    "description": "The Rolex Datejust Women's watch is an iconic timepiece designed for women. With a timeless design and a date complication, it offers both elegance and functionality.",
+    "image": "/media/products/km-192.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/womens-watches/rolex-datejust-women/1.webp",
+    "source": "https://dummyjson.com/products/192",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 132000,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Watches"
+    },
+    "tags": [
+      "Watches",
+      "womens watches"
+    ]
+  },
+  {
+    "id": "km-193",
+    "title": "Watch Gold for Women",
+    "brand": "Fashion Gold",
+    "department": "Watches",
+    "type": "womens watches",
+    "description": "The Gold Women's Watch is a stunning accessory that combines luxury and style. Featuring a gold-plated case and a chic design, it adds a touch of glamour to any outfit.",
+    "image": "/media/products/km-193.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/womens-watches/watch-gold-for-women/1.webp",
+    "source": "https://dummyjson.com/products/193",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 9600,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Watches"
+    },
+    "tags": [
+      "Watches",
+      "womens watches"
+    ]
+  },
+  {
+    "id": "km-194",
+    "title": "Women's Wrist Watch",
+    "brand": "Fashion Co.",
+    "department": "Watches",
+    "type": "womens watches",
+    "description": "The Women's Wrist Watch is a versatile and fashionable timepiece for everyday wear. With a comfortable strap and a simple yet elegant design, it complements various styles.",
+    "image": "/media/products/km-194.webp",
+    "imageSource": "https://cdn.dummyjson.com/product-images/womens-watches/women's-wrist-watch/1.webp",
+    "source": "https://dummyjson.com/products/194",
+    "rights": "DummyJSON sample catalogue image. Commercial rights unverified.",
+    "price": 1560,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Department": "Watches"
+    },
+    "tags": [
+      "Watches",
+      "womens watches"
+    ]
+  },
+  {
+    "id": "gh-gourmet-wooden-box",
+    "brand": "Skin Gourmet",
+    "title": "Gourmet Wooden Box",
+    "department": "Home",
+    "type": "Home",
+    "description": "Gourmet Wooden Box from Skin Gourmet, Ghana.",
+    "image": "/media/products/gh-gourmet-wooden-box.webp",
+    "imageSource": "https://skingourmet.com/wp-content/uploads/2025/04/BOX-11-768x512.png",
+    "source": "https://skingourmet.com/product/gourmet-wooden-box/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 580.0,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Maker": "Skin Gourmet"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Home"
+    ]
+  },
+  {
+    "id": "gh-round-chopping-board",
+    "brand": "Skin Gourmet",
+    "title": "Round Chopping Board",
+    "department": "Kitchen",
+    "type": "Kitchen",
+    "description": "Round Chopping Board from Skin Gourmet, Ghana.",
+    "image": "/media/products/gh-round-chopping-board.webp",
+    "imageSource": "https://skingourmet.com/wp-content/uploads/2025/04/ROUND-BOARD-1-768x512.png",
+    "source": "https://skingourmet.com/product/round-chopping-board/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 480.0,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Maker": "Skin Gourmet"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Kitchen"
+    ]
+  },
+  {
+    "id": "gh-gourmet-chopping-board",
+    "brand": "Skin Gourmet",
+    "title": "Gourmet Chopping Board",
+    "department": "Kitchen",
+    "type": "Kitchen",
+    "description": "Gourmet Chopping Board from Skin Gourmet, Ghana.",
+    "image": "/media/products/gh-gourmet-chopping-board.webp",
+    "imageSource": "https://skingourmet.com/wp-content/uploads/2025/04/BOARD-768x512.png",
+    "source": "https://skingourmet.com/product/gourmet-chopping-board/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 430.0,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Maker": "Skin Gourmet"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Kitchen"
+    ]
+  },
+  {
+    "id": "gh-ghana-turmeric-mask",
+    "brand": "Skin Gourmet",
+    "title": "Turmeric Face Mask, Made in Ghana",
+    "department": "Bath & body",
+    "type": "Bath & body",
+    "description": "Turmeric Face Mask, Made in Ghana from Skin Gourmet, Ghana. For external use only.",
+    "image": "/media/products/gh-ghana-turmeric-mask.webp",
+    "imageSource": "https://skingourmet.com/wp-content/uploads/2025/02/Studio-Project-2-1-768x1152.png",
+    "source": "https://skingourmet.com/product/ghana-turmeric-mask/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 120.0,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Maker": "Skin Gourmet"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Bath & body"
+    ]
+  },
+  {
+    "id": "gh-raw-coffee-mint-black-soap",
+    "brand": "Skin Gourmet",
+    "title": "Raw Coffee & Mint Black Soap",
+    "department": "Bath & body",
+    "type": "Bath & body",
+    "description": "Raw Coffee & Mint Black Soap from Skin Gourmet, Ghana. For external use only.",
+    "image": "/media/products/gh-raw-coffee-mint-black-soap.webp",
+    "imageSource": "https://skingourmet.com/wp-content/uploads/2025/02/Studio-Project-4-768x780.png",
+    "source": "https://skingourmet.com/product/raw-coffee-mint-black-soap/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 150.0,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Maker": "Skin Gourmet"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Bath & body"
+    ]
+  },
+  {
+    "id": "gh-peppermint-bar-black-soap",
+    "brand": "Skin Gourmet",
+    "title": "Peppermint Bar Black Soap",
+    "department": "Bath & body",
+    "type": "Bath & body",
+    "description": "Peppermint Bar Black Soap from Skin Gourmet, Ghana. For external use only.",
+    "image": "/media/products/gh-peppermint-bar-black-soap.webp",
+    "imageSource": "https://skingourmet.com/wp-content/uploads/2025/02/Studio-Project-2-768x512.png",
+    "source": "https://skingourmet.com/product/peppermint-bar-black-soap/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 170.0,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Maker": "Skin Gourmet"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Bath & body"
+    ]
+  },
+  {
+    "id": "gh-gourmet-preserving-spoon",
+    "brand": "Skin Gourmet",
+    "title": "Gourmet Preserving Spoon",
+    "department": "Kitchen",
+    "type": "Kitchen",
+    "description": "Gourmet Preserving Spoon from Skin Gourmet, Ghana.",
+    "image": "/media/products/gh-gourmet-preserving-spoon.webp",
+    "imageSource": "https://skingourmet.com/wp-content/uploads/2024/11/spoon-768x1102.png",
+    "source": "https://skingourmet.com/product/gourmet-preserving-spoon/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 100.0,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Maker": "Skin Gourmet"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Kitchen"
+    ]
+  },
+  {
+    "id": "gh-coconut-bowl",
+    "brand": "Skin Gourmet",
+    "title": "Gourmet Coconut Bowl",
+    "department": "Kitchen",
+    "type": "Kitchen",
+    "description": "Gourmet Coconut Bowl from Skin Gourmet, Ghana.",
+    "image": "/media/products/gh-coconut-bowl.webp",
+    "imageSource": "https://skingourmet.com/wp-content/uploads/2024/11/coconut-bowl-768x1102.png",
+    "source": "https://skingourmet.com/product/coconut-bowl/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 120.0,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Maker": "Skin Gourmet"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Kitchen"
+    ]
+  },
+  {
+    "id": "gh-honey-mint-balm",
+    "brand": "Skin Gourmet",
+    "title": "Honey & Mint Balm",
+    "department": "Bath & body",
+    "type": "Bath & body",
+    "description": "Honey & Mint Balm from Skin Gourmet, Ghana. For external use only.",
+    "image": "/media/products/gh-honey-mint-balm.webp",
+    "imageSource": "https://skingourmet.com/wp-content/uploads/2024/11/Studio-Project-5-768x780.png",
+    "source": "https://skingourmet.com/product/honey-mint-balm/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 120.0,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Maker": "Skin Gourmet"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Bath & body"
+    ]
+  },
+  {
+    "id": "gh-palm-kernel-butter",
+    "brand": "Skin Gourmet",
+    "title": "Palm Kernel Butter",
+    "department": "Bath & body",
+    "type": "Bath & body",
+    "description": "Palm Kernel Butter from Skin Gourmet, Ghana.",
+    "image": "/media/products/gh-palm-kernel-butter.webp",
+    "imageSource": "https://skingourmet.com/wp-content/uploads/2024/11/Palm-kernel-butter-768x1152.png",
+    "source": "https://skingourmet.com/product/palm-kernel-butter/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 230.0,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Maker": "Skin Gourmet"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Bath & body"
+    ]
+  },
+  {
+    "id": "gh-cocoa-coconut-shea",
+    "brand": "Skin Gourmet",
+    "title": "Cocoa & Coconut Butter",
+    "department": "Bath & body",
+    "type": "Bath & body",
+    "description": "Cocoa & Coconut Butter from Skin Gourmet, Ghana.",
+    "image": "/media/products/gh-cocoa-coconut-shea.webp",
+    "imageSource": "https://skingourmet.com/wp-content/uploads/2024/11/Cocoa-coconut-butter-1-768x1152.png",
+    "source": "https://skingourmet.com/product/cocoa-coconut-shea/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 230.0,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Maker": "Skin Gourmet"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Bath & body"
+    ]
+  },
+  {
+    "id": "gh-cocoa-wild-honey-butter",
+    "brand": "Skin Gourmet",
+    "title": "Cocoa & Wild Honey Butter",
+    "department": "Bath & body",
+    "type": "Bath & body",
+    "description": "Cocoa & Wild Honey Butter from Skin Gourmet, Ghana.",
+    "image": "/media/products/gh-cocoa-wild-honey-butter.webp",
+    "imageSource": "https://skingourmet.com/wp-content/uploads/2024/11/Studio-Project-1-1-768x1152.png",
+    "source": "https://skingourmet.com/product/cocoa-wild-honey-butter/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 230.0,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Maker": "Skin Gourmet"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Bath & body"
+    ]
+  },
+  {
+    "id": "gh-baobab-shea-butter",
+    "brand": "Skin Gourmet",
+    "title": "Baobab & Shea Butter",
+    "department": "Bath & body",
+    "type": "Bath & body",
+    "description": "Baobab & Shea Butter from Skin Gourmet, Ghana. For external use only.",
+    "image": "/media/products/gh-baobab-shea-butter.webp",
+    "imageSource": "https://skingourmet.com/wp-content/uploads/2024/11/Baobab-and-shea-768x1152.png",
+    "source": "https://skingourmet.com/product/baobab-shea-butter/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 170.0,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Maker": "Skin Gourmet"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Bath & body"
+    ]
+  },
+  {
+    "id": "gh-cocoa-ghana-sea-salt-scrub",
+    "brand": "Skin Gourmet",
+    "title": "Raw Cocoa Sugar Paste",
+    "department": "Bath & body",
+    "type": "Bath & body",
+    "description": "Raw Cocoa Sugar Paste from Skin Gourmet, Ghana.",
+    "image": "/media/products/gh-cocoa-ghana-sea-salt-scrub.webp",
+    "imageSource": "https://skingourmet.com/wp-content/uploads/2024/11/Studio-Project-3-768x780.png",
+    "source": "https://skingourmet.com/product/cocoa-ghana-sea-salt-scrub/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 150.0,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Maker": "Skin Gourmet"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Bath & body"
+    ]
+  },
+  {
+    "id": "gh-coconut-cinnamon-exfoliating-salt",
+    "brand": "Skin Gourmet",
+    "title": "Coconut & Cinnamon Exfoliating Salt",
+    "department": "Bath & body",
+    "type": "Bath & body",
+    "description": "Coconut & Cinnamon Exfoliating Salt from Skin Gourmet, Ghana.",
+    "image": "/media/products/gh-coconut-cinnamon-exfoliating-salt.webp",
+    "imageSource": "https://skingourmet.com/wp-content/uploads/2024/11/coconut-salt-768x1152.png",
+    "source": "https://skingourmet.com/product/coconut-cinnamon-exfoliating-salt/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 150.0,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Maker": "Skin Gourmet"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Bath & body"
+    ]
+  },
+  {
+    "id": "gh-coffee-moringa-paste",
+    "brand": "Skin Gourmet",
+    "title": "Coffee & Moringa Paste",
+    "department": "Bath & body",
+    "type": "Bath & body",
+    "description": "Coffee & Moringa Paste from Skin Gourmet, Ghana.",
+    "image": "/media/products/gh-coffee-moringa-paste.webp",
+    "imageSource": "https://skingourmet.com/wp-content/uploads/2024/11/coffee-moringa-768x1152.png",
+    "source": "https://skingourmet.com/product/coffee-moringa-paste/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 150.0,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Maker": "Skin Gourmet"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Bath & body"
+    ]
+  },
+  {
+    "id": "gh-baobab-sugar-scrub",
+    "brand": "Skin Gourmet",
+    "title": "Baobab Sugar Scrub",
+    "department": "Bath & body",
+    "type": "Bath & body",
+    "description": "Baobab Sugar Scrub from Skin Gourmet, Ghana. For external use only.",
+    "image": "/media/products/gh-baobab-sugar-scrub.webp",
+    "imageSource": "https://skingourmet.com/wp-content/uploads/2024/11/Baobab-Scrub-768x1152.png",
+    "source": "https://skingourmet.com/product/baobab-sugar-scrub/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 120.0,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Maker": "Skin Gourmet"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Bath & body"
+    ]
+  },
+  {
+    "id": "gh-ghana-clay-mask",
+    "brand": "Skin Gourmet",
+    "title": "Ghana Clay Mask",
+    "department": "Bath & body",
+    "type": "Bath & body",
+    "description": "Ghana Clay Mask from Skin Gourmet, Ghana. For external use only.",
+    "image": "/media/products/gh-ghana-clay-mask.webp",
+    "imageSource": "https://skingourmet.com/wp-content/uploads/2024/11/clay-mask-768x1152.png",
+    "source": "https://skingourmet.com/product/ghana-clay-mask/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 120.0,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Maker": "Skin Gourmet"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Bath & body"
+    ]
+  },
+  {
+    "id": "gh-hibiscus-tea-tree-sugar-scrub",
+    "brand": "Skin Gourmet",
+    "title": "Hibiscus & Tea Tree Sugar Scrub",
+    "department": "Bath & body",
+    "type": "Bath & body",
+    "description": "Hibiscus & Tea Tree Sugar Scrub from Skin Gourmet, Ghana. For external use only.",
+    "image": "/media/products/gh-hibiscus-tea-tree-sugar-scrub.webp",
+    "imageSource": "https://skingourmet.com/wp-content/uploads/2024/11/Hibiscus-768x1152.png",
+    "source": "https://skingourmet.com/product/hibiscus-tea-tree-sugar-scrub/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 120.0,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Maker": "Skin Gourmet"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Bath & body"
+    ]
+  },
+  {
+    "id": "gh-beard-oil",
+    "brand": "Skin Gourmet",
+    "title": "Beard Oil",
+    "department": "Bath & body",
+    "type": "Bath & body",
+    "description": "Beard Oil from Skin Gourmet, Ghana. For external use only.",
+    "image": "/media/products/gh-beard-oil.webp",
+    "imageSource": "https://skingourmet.com/wp-content/uploads/2024/11/beard-50ml-768x1152.png",
+    "source": "https://skingourmet.com/product/beard-oil/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 180.0,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Maker": "Skin Gourmet"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Bath & body"
+    ]
+  },
+  {
+    "id": "gh-moringa-oil",
+    "brand": "Skin Gourmet",
+    "title": "Moringa Oil",
+    "department": "Bath & body",
+    "type": "Bath & body",
+    "description": "Moringa Oil from Skin Gourmet, Ghana.",
+    "image": "/media/products/gh-moringa-oil.webp",
+    "imageSource": "https://skingourmet.com/wp-content/uploads/2024/11/moringa-1-768x1152.png",
+    "source": "https://skingourmet.com/product/moringa-oil/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 200.0,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Maker": "Skin Gourmet"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Bath & body"
+    ]
+  },
+  {
+    "id": "gh-vanilla-shea-oil",
+    "brand": "Skin Gourmet",
+    "title": "Vanilla & Shea Oil",
+    "department": "Bath & body",
+    "type": "Bath & body",
+    "description": "Vanilla & Shea Oil from Skin Gourmet, Ghana.",
+    "image": "/media/products/gh-vanilla-shea-oil.webp",
+    "imageSource": "https://skingourmet.com/wp-content/uploads/2024/11/vanilla-shea-768x1102.png",
+    "source": "https://skingourmet.com/product/vanilla-shea-oil/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 270.0,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Maker": "Skin Gourmet"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Bath & body"
+    ]
+  },
+  {
+    "id": "gh-gourmet-body-oil",
+    "brand": "Skin Gourmet",
+    "title": "Gourmet Oil",
+    "department": "Bath & body",
+    "type": "Bath & body",
+    "description": "Gourmet Oil from Skin Gourmet, Ghana. For external use only.",
+    "image": "/media/products/gh-gourmet-body-oil.webp",
+    "imageSource": "https://skingourmet.com/wp-content/uploads/2024/11/Gourmet-oil-250-768x1102.png",
+    "source": "https://skingourmet.com/product/gourmet-body-oil/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 270.0,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Maker": "Skin Gourmet"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Bath & body"
+    ]
+  },
+  {
+    "id": "gh-baobab-oil",
+    "brand": "Skin Gourmet",
+    "title": "Baobab Oil",
+    "department": "Bath & body",
+    "type": "Bath & body",
+    "description": "Baobab Oil from Skin Gourmet, Ghana. For external use only.",
+    "image": "/media/products/gh-baobab-oil.webp",
+    "imageSource": "https://skingourmet.com/wp-content/uploads/2024/11/Boabab--768x1102.png",
+    "source": "https://skingourmet.com/product/baobab-oil/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 200.0,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Maker": "Skin Gourmet"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Bath & body"
+    ]
+  },
+  {
+    "id": "gh-palm-kernel-oil",
+    "brand": "Skin Gourmet",
+    "title": "Palm Kernel Oil",
+    "department": "Bath & body",
+    "type": "Bath & body",
+    "description": "Palm Kernel Oil from Skin Gourmet, Ghana.",
+    "image": "/media/products/gh-palm-kernel-oil.webp",
+    "imageSource": "https://skingourmet.com/wp-content/uploads/2024/11/palm-kernel-768x1102.png",
+    "source": "https://skingourmet.com/product/palm-kernel-oil/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 170.0,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Maker": "Skin Gourmet"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Bath & body"
+    ]
+  },
+  {
+    "id": "gh-avocado-oil",
+    "brand": "Skin Gourmet",
+    "title": "Avocado Oil",
+    "department": "Bath & body",
+    "type": "Bath & body",
+    "description": "Avocado Oil from Skin Gourmet, Ghana.",
+    "image": "/media/products/gh-avocado-oil.webp",
+    "imageSource": "https://skingourmet.com/wp-content/uploads/2024/11/Avocado-768x1102.png",
+    "source": "https://skingourmet.com/product/avocado-oil/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 170.0,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Maker": "Skin Gourmet"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Bath & body"
+    ]
+  },
+  {
+    "id": "gh-neem-oil",
+    "brand": "Skin Gourmet",
+    "title": "Neem Oil",
+    "department": "Bath & body",
+    "type": "Bath & body",
+    "description": "Neem Oil from Skin Gourmet, Ghana. For external use only.",
+    "image": "/media/products/gh-neem-oil.webp",
+    "imageSource": "https://skingourmet.com/wp-content/uploads/2024/11/Neem--768x1102.png",
+    "source": "https://skingourmet.com/product/neem-oil/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 170.0,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Maker": "Skin Gourmet"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Bath & body"
+    ]
+  },
+  {
+    "id": "gh-castor-oil",
+    "brand": "Skin Gourmet",
+    "title": "Castor Oil",
+    "department": "Bath & body",
+    "type": "Bath & body",
+    "description": "Castor Oil from Skin Gourmet, Ghana. For external use only.",
+    "image": "/media/products/gh-castor-oil.webp",
+    "imageSource": "https://skingourmet.com/wp-content/uploads/2024/11/castor--768x1102.png",
+    "source": "https://skingourmet.com/product/castor-oil/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 200.0,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Maker": "Skin Gourmet"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Bath & body"
+    ]
+  },
+  {
+    "id": "gh-shea-oil",
+    "brand": "Skin Gourmet",
+    "title": "Shea Oil",
+    "department": "Bath & body",
+    "type": "Bath & body",
+    "description": "Shea Oil from Skin Gourmet, Ghana.",
+    "image": "/media/products/gh-shea-oil.webp",
+    "imageSource": "https://skingourmet.com/wp-content/uploads/2024/11/shea-oil--768x1102.png",
+    "source": "https://skingourmet.com/product/shea-oil/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 170.0,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Maker": "Skin Gourmet"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Bath & body"
+    ]
+  },
+  {
+    "id": "gh-coconut-oil",
+    "brand": "Skin Gourmet",
+    "title": "Coconut Oil",
+    "department": "Bath & body",
+    "type": "Bath & body",
+    "description": "Coconut Oil from Skin Gourmet, Ghana.",
+    "image": "/media/products/gh-coconut-oil.webp",
+    "imageSource": "https://skingourmet.com/wp-content/uploads/2024/11/coconut-oil-1-768x1069.png",
+    "source": "https://skingourmet.com/product/coconut-oil/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 230.0,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Maker": "Skin Gourmet"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Bath & body"
+    ]
+  },
+  {
+    "id": "gh-wild-northern-honey",
+    "brand": "Skin Gourmet",
+    "title": "Wild Northern Honey",
+    "department": "Food & pantry",
+    "type": "Food & pantry",
+    "description": "Wild Northern Honey from Skin Gourmet, Ghana.",
+    "image": "/media/products/gh-wild-northern-honey.webp",
+    "imageSource": "https://skingourmet.com/wp-content/uploads/2024/11/honey-768x1102.png",
+    "source": "https://skingourmet.com/product/wild-northern-honey/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 270.0,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Maker": "Skin Gourmet"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Food & pantry"
+    ]
+  },
+  {
+    "id": "gh-raw-cocoa-honey",
+    "brand": "Skin Gourmet",
+    "title": "Raw Cocoa Honey",
+    "department": "Food & pantry",
+    "type": "Food & pantry",
+    "description": "Raw Cocoa Honey from Skin Gourmet, Ghana.",
+    "image": "/media/products/gh-raw-cocoa-honey.webp",
+    "imageSource": "https://skingourmet.com/wp-content/uploads/2024/11/Raw-cocoa-h-768x1102.png",
+    "source": "https://skingourmet.com/product/raw-cocoa-honey/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 280.0,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Maker": "Skin Gourmet"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Food & pantry"
+    ]
+  },
+  {
+    "id": "gh-cinnamon-wild-honey",
+    "brand": "Skin Gourmet",
+    "title": "Cinnamon & Wild Honey",
+    "department": "Food & pantry",
+    "type": "Food & pantry",
+    "description": "Cinnamon & Wild Honey from Skin Gourmet, Ghana.",
+    "image": "/media/products/gh-cinnamon-wild-honey.webp",
+    "imageSource": "https://skingourmet.com/wp-content/uploads/2024/11/Cinna-1-768x1102.png",
+    "source": "https://skingourmet.com/product/cinnamon-wild-honey/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 270.0,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Maker": "Skin Gourmet"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Food & pantry"
+    ]
+  },
+  {
+    "id": "gh-wild-ghana-coffee",
+    "brand": "Skin Gourmet",
+    "title": "Wild Ghana Coffee",
+    "department": "Food & pantry",
+    "type": "Food & pantry",
+    "description": "Wild Ghana Coffee from Skin Gourmet, Ghana.",
+    "image": "/media/products/gh-wild-ghana-coffee.webp",
+    "imageSource": "https://skingourmet.com/wp-content/uploads/2024/11/wild-coffee-768x1102.png",
+    "source": "https://skingourmet.com/product/wild-ghana-coffee/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 220.0,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Maker": "Skin Gourmet"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Food & pantry"
+    ]
+  },
+  {
+    "id": "gh-raw-cocoa-powder",
+    "brand": "Skin Gourmet",
+    "title": "Raw Cocoa Powder",
+    "department": "Food & pantry",
+    "type": "Food & pantry",
+    "description": "Raw Cocoa Powder from Skin Gourmet, Ghana.",
+    "image": "/media/products/gh-raw-cocoa-powder.webp",
+    "imageSource": "https://skingourmet.com/wp-content/uploads/2024/11/cocoa-powder-768x1102.png",
+    "source": "https://skingourmet.com/product/raw-cocoa-powder/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 140.0,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Maker": "Skin Gourmet"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Food & pantry"
+    ]
+  },
+  {
+    "id": "gh-wild-popcorn",
+    "brand": "Skin Gourmet",
+    "title": "Wild Popcorn",
+    "department": "Food & pantry",
+    "type": "Food & pantry",
+    "description": "Wild Popcorn from Skin Gourmet, Ghana.",
+    "image": "/media/products/gh-wild-popcorn.webp",
+    "imageSource": "https://skingourmet.com/wp-content/uploads/2024/11/popcorn-1-768x1152.png",
+    "source": "https://skingourmet.com/product/wild-popcorn/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 50.0,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Maker": "Skin Gourmet"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Food & pantry"
+    ]
+  },
+  {
+    "id": "gh-coffee-black-soap-scrub",
+    "brand": "Skin Gourmet",
+    "title": "Coffee & Black Soap Scrub",
+    "department": "Bath & body",
+    "type": "Bath & body",
+    "description": "Coffee & Black Soap Scrub from Skin Gourmet, Ghana. For external use only.",
+    "image": "/media/products/gh-coffee-black-soap-scrub.webp",
+    "imageSource": "https://skingourmet.com/wp-content/uploads/2024/11/coffee-scrub-768x1152.png",
+    "source": "https://skingourmet.com/product/coffee-black-soap-scrub/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 150.0,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Maker": "Skin Gourmet"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Bath & body"
+    ]
+  },
+  {
+    "id": "gh-ginger-propolis-toner",
+    "brand": "Skin Gourmet",
+    "title": "Ginger & Propolis Toner",
+    "department": "Bath & body",
+    "type": "Bath & body",
+    "description": "Ginger & Propolis Toner from Skin Gourmet, Ghana. For external use only.",
+    "image": "/media/products/gh-ginger-propolis-toner.webp",
+    "imageSource": "https://skingourmet.com/wp-content/uploads/2024/11/toner-768x982.png",
+    "source": "https://skingourmet.com/product/ginger-propolis-toner/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 280.0,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Maker": "Skin Gourmet"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Bath & body"
+    ]
+  },
+  {
+    "id": "gh-african-bar-saop",
+    "brand": "Skin Gourmet",
+    "title": "African Bar Soap",
+    "department": "Bath & body",
+    "type": "Bath & body",
+    "description": "African Bar Soap from Skin Gourmet, Ghana. For external use only.",
+    "image": "/media/products/gh-african-bar-saop.webp",
+    "imageSource": "https://skingourmet.com/wp-content/uploads/2024/11/bar-2-768x982.png",
+    "source": "https://skingourmet.com/product/african-bar-saop/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 170.0,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Maker": "Skin Gourmet"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Bath & body"
+    ]
+  },
+  {
+    "id": "gh-lemongrass-black-soap",
+    "brand": "Skin Gourmet",
+    "title": "Lemongrass Black Soap",
+    "department": "Bath & body",
+    "type": "Bath & body",
+    "description": "Lemongrass Black Soap from Skin Gourmet, Ghana. For external use only.",
+    "image": "/media/products/gh-lemongrass-black-soap.webp",
+    "imageSource": "https://skingourmet.com/wp-content/uploads/2024/11/Studio-Project-2-768x1058.png",
+    "source": "https://skingourmet.com/product/lemongrass-black-soap/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 180.0,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Maker": "Skin Gourmet"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Bath & body"
+    ]
+  },
+  {
+    "id": "gh-baobab-black-soap",
+    "brand": "Skin Gourmet",
+    "title": "Baobab Black Soap",
+    "department": "Bath & body",
+    "type": "Bath & body",
+    "description": "Baobab Black Soap from Skin Gourmet, Ghana. For external use only.",
+    "image": "/media/products/gh-baobab-black-soap.webp",
+    "imageSource": "https://skingourmet.com/wp-content/uploads/2024/11/Baobab-00-1-768x1152.png",
+    "source": "https://skingourmet.com/product/baobab-black-soap/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 180.0,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Maker": "Skin Gourmet"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Bath & body"
+    ]
+  },
+  {
+    "id": "gh-tea-tree-black-soap-with-wild-northern-honey",
+    "brand": "Skin Gourmet",
+    "title": "Tea Tree Black Soap",
+    "department": "Bath & body",
+    "type": "Bath & body",
+    "description": "Tea Tree Black Soap from Skin Gourmet, Ghana. For external use only.",
+    "image": "/media/products/gh-tea-tree-black-soap-with-wild-northern-honey.webp",
+    "imageSource": "https://skingourmet.com/wp-content/uploads/2024/11/tea-t-768x982.png",
+    "source": "https://skingourmet.com/product/tea-tree-black-soap-with-wild-northern-honey/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 180.0,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Maker": "Skin Gourmet"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Bath & body"
+    ]
+  },
+  {
+    "id": "gh-peppermint-black-soap-2",
+    "brand": "Skin Gourmet",
+    "title": "Peppermint Black Soap",
+    "department": "Bath & body",
+    "type": "Bath & body",
+    "description": "Peppermint Black Soap from Skin Gourmet, Ghana. For external use only.",
+    "image": "/media/products/gh-peppermint-black-soap-2.webp",
+    "imageSource": "https://skingourmet.com/wp-content/uploads/2024/11/pepperm-1-768x982.png",
+    "source": "https://skingourmet.com/product/peppermint-black-soap-2/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 180.0,
+    "options": [
+      "Standard"
+    ],
+    "specs": {
+      "Maker": "Skin Gourmet"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Bath & body"
+    ]
+  },
+  {
+    "id": "gh-patent-executive-loafer",
+    "brand": "Horseman Shoes",
+    "title": "Patent Executive Loafer",
+    "department": "Footwear",
+    "type": "Footwear",
+    "description": "Patent Executive Loafer from Horseman Shoes, Ghana.",
+    "image": "/media/products/gh-patent-executive-loafer.webp",
+    "imageSource": "https://horsemanshoes.com/hm_content/uploads/2024/04/Executive_Loafer4-768x1024.jpg",
+    "source": "https://horsemanshoes.com/product/patent-executive-loafer/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 900.0,
+    "options": [
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46"
+    ],
+    "specs": {
+      "Size": "40, 41, 42, 43, 44, 45, 46"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Footwear"
+    ]
+  },
+  {
+    "id": "gh-horseman-monkstrap",
+    "brand": "Horseman Shoes",
+    "title": "Horseman Monkstrap",
+    "department": "Footwear",
+    "type": "Footwear",
+    "description": "Horseman Monkstrap from Horseman Shoes, Ghana.",
+    "image": "/media/products/gh-horseman-monkstrap.webp",
+    "imageSource": "https://horsemanshoes.com/hm_content/uploads/2022/03/Monkstrap3-768x1024.jpg",
+    "source": "https://horsemanshoes.com/product/horseman-monkstrap/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 900.0,
+    "options": [
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46"
+    ],
+    "specs": {
+      "Size": "40, 41, 42, 43, 44, 45, 46"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Footwear"
+    ]
+  },
+  {
+    "id": "gh-horseman-chairman-moccasin-brown",
+    "brand": "Horseman Shoes",
+    "title": "Horseman Chairman Moccasin – Brown",
+    "department": "Footwear",
+    "type": "Footwear",
+    "description": "Horseman Chairman Moccasin – Brown from Horseman Shoes, Ghana.",
+    "image": "/media/products/gh-horseman-chairman-moccasin-brown.webp",
+    "imageSource": "https://horsemanshoes.com/hm_content/uploads/2020/05/Chairman_moccasin_bn_2-768x1024.jpg",
+    "source": "https://horsemanshoes.com/product/horseman-chairman-moccasin-brown/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 900.0,
+    "options": [
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46",
+      "47"
+    ],
+    "specs": {
+      "Size": "40, 41, 42, 43, 44, 45, 46, 47"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Footwear"
+    ]
+  },
+  {
+    "id": "gh-shebrogues-afra-mustard",
+    "brand": "Horseman Shoes",
+    "title": "Shebrogues Afra Mustard",
+    "department": "Footwear",
+    "type": "Footwear",
+    "description": "Shebrogues Afra Mustard from Horseman Shoes, Ghana.",
+    "image": "/media/products/gh-shebrogues-afra-mustard.webp",
+    "imageSource": "https://horsemanshoes.com/hm_content/uploads/2020/05/Shebrogues-afra-mustard-570x650.jpg",
+    "source": "https://horsemanshoes.com/product/shebrogues-afra-mustard/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 600.0,
+    "options": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42"
+    ],
+    "specs": {
+      "Size": "36, 37, 38, 39, 40, 41, 42"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Footwear"
+    ]
+  },
+  {
+    "id": "gh-shebrogues-plain-mustard",
+    "brand": "Horseman Shoes",
+    "title": "Shebrogues Plain Mustard",
+    "department": "Footwear",
+    "type": "Footwear",
+    "description": "Shebrogues Plain Mustard from Horseman Shoes, Ghana.",
+    "image": "/media/products/gh-shebrogues-plain-mustard.webp",
+    "imageSource": "https://horsemanshoes.com/hm_content/uploads/2020/05/Shebrogues-plain-mustard-570x650.jpg",
+    "source": "https://horsemanshoes.com/product/shebrogues-plain-mustard/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 600.0,
+    "options": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42"
+    ],
+    "specs": {
+      "Size": "36, 37, 38, 39, 40, 41, 42"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Footwear"
+    ]
+  },
+  {
+    "id": "gh-shebrogues-all-browny",
+    "brand": "Horseman Shoes",
+    "title": "Shebrogues all browny",
+    "department": "Footwear",
+    "type": "Footwear",
+    "description": "Shebrogues all browny from Horseman Shoes, Ghana.",
+    "image": "/media/products/gh-shebrogues-all-browny.webp",
+    "imageSource": "https://horsemanshoes.com/hm_content/uploads/2020/05/Shebrogues-all-browny-570x650.jpg",
+    "source": "https://horsemanshoes.com/product/shebrogues-all-browny/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 600.0,
+    "options": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42"
+    ],
+    "specs": {
+      "Size": "36, 37, 38, 39, 40, 41, 42"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Footwear"
+    ]
+  },
+  {
+    "id": "gh-shebrogues-bluebird",
+    "brand": "Horseman Shoes",
+    "title": "Shebrogues bluebird",
+    "department": "Footwear",
+    "type": "Footwear",
+    "description": "Shebrogues bluebird from Horseman Shoes, Ghana.",
+    "image": "/media/products/gh-shebrogues-bluebird.webp",
+    "imageSource": "https://horsemanshoes.com/hm_content/uploads/2020/05/Shebrogues-bluebird-1-768x1024.jpg",
+    "source": "https://horsemanshoes.com/product/shebrogues-bluebird/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 600.0,
+    "options": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42"
+    ],
+    "specs": {
+      "Size": "36, 37, 38, 39, 40, 41, 42"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Footwear"
+    ]
+  },
+  {
+    "id": "gh-shebrogues-coal",
+    "brand": "Horseman Shoes",
+    "title": "Shebrogues Coal",
+    "department": "Footwear",
+    "type": "Footwear",
+    "description": "Shebrogues Coal from Horseman Shoes, Ghana.",
+    "image": "/media/products/gh-shebrogues-coal.webp",
+    "imageSource": "https://horsemanshoes.com/hm_content/uploads/2020/05/Shebrogues-coal-570x650.jpg",
+    "source": "https://horsemanshoes.com/product/shebrogues-coal/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 600.0,
+    "options": [
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42"
+    ],
+    "specs": {
+      "Size": "36, 37, 38, 39, 40, 41, 42"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Footwear"
+    ]
+  },
+  {
+    "id": "gh-horseman-formal-brogues-men",
+    "brand": "Horseman Shoes",
+    "title": "Horseman Formal Brogues (Men)",
+    "department": "Footwear",
+    "type": "Footwear",
+    "description": "Horseman Formal Brogues (Men) from Horseman Shoes, Ghana.",
+    "image": "/media/products/gh-horseman-formal-brogues-men.webp",
+    "imageSource": "https://horsemanshoes.com/hm_content/uploads/2020/03/Horseman-Formal-Brogues-3-2-768x1024.jpg",
+    "source": "https://horsemanshoes.com/product/horseman-formal-brogues-men/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 900.0,
+    "options": [
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46"
+    ],
+    "specs": {
+      "Size": "40, 41, 42, 43, 44, 45, 46"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Footwear"
+    ]
+  },
+  {
+    "id": "gh-horseman-brown-classic-men",
+    "brand": "Horseman Shoes",
+    "title": "Horseman Brown Classic (Men)",
+    "department": "Footwear",
+    "type": "Footwear",
+    "description": "Horseman Brown Classic (Men) from Horseman Shoes, Ghana.",
+    "image": "/media/products/gh-horseman-brown-classic-men.webp",
+    "imageSource": "https://horsemanshoes.com/hm_content/uploads/2020/06/Horseman-Classics-lide-2-570x676.png",
+    "source": "https://horsemanshoes.com/product/horseman-brown-classic-men/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 1000.0,
+    "options": [
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46"
+    ],
+    "specs": {
+      "Size": "40, 41, 42, 43, 44, 45, 46"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Footwear"
+    ]
+  },
+  {
+    "id": "gh-horseman-black-penny-loafers-men",
+    "brand": "Horseman Shoes",
+    "title": "Horseman Black Penny Loafers (Men)",
+    "department": "Footwear",
+    "type": "Footwear",
+    "description": "Horseman Black Penny Loafers (Men) from Horseman Shoes, Ghana.",
+    "image": "/media/products/gh-horseman-black-penny-loafers-men.webp",
+    "imageSource": "https://horsemanshoes.com/hm_content/uploads/2020/03/Mens-Penny-Loafers-black-768x1024.jpg",
+    "source": "https://horsemanshoes.com/product/horseman-black-penny-loafers-men/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 900.0,
+    "options": [
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46"
+    ],
+    "specs": {
+      "Size": "40, 41, 42, 43, 44, 45, 46"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Footwear"
+    ]
+  },
+  {
+    "id": "gh-horseman-brown-penny-loafers-men",
+    "brand": "Horseman Shoes",
+    "title": "Horseman Brown Penny Loafers (Men)",
+    "department": "Footwear",
+    "type": "Footwear",
+    "description": "Horseman Brown Penny Loafers (Men) from Horseman Shoes, Ghana.",
+    "image": "/media/products/gh-horseman-brown-penny-loafers-men.webp",
+    "imageSource": "https://horsemanshoes.com/hm_content/uploads/2020/03/Mens-Penny-Loafers-5-5-768x1024.jpg",
+    "source": "https://horsemanshoes.com/product/horseman-brown-penny-loafers-men/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 900.0,
+    "options": [
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46"
+    ],
+    "specs": {
+      "Size": "40, 41, 42, 43, 44, 45, 46"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Footwear"
+    ]
+  },
+  {
+    "id": "gh-horseman-black-py-men",
+    "brand": "Horseman Shoes",
+    "title": "Horseman Black PY (Men)",
+    "department": "Footwear",
+    "type": "Footwear",
+    "description": "Horseman Black PY (Men) from Horseman Shoes, Ghana.",
+    "image": "/media/products/gh-horseman-black-py-men.webp",
+    "imageSource": "https://horsemanshoes.com/hm_content/uploads/2020/03/Horseman-PY-8-1-768x1024.jpg",
+    "source": "https://horsemanshoes.com/product/horseman-black-py-men/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 900.0,
+    "options": [
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46"
+    ],
+    "specs": {
+      "Size": "40, 41, 42, 43, 44, 45, 46"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Footwear"
+    ]
+  },
+  {
+    "id": "gh-horseman-black-natty-men",
+    "brand": "Horseman Shoes",
+    "title": "Horseman Black Natty (Men)",
+    "department": "Footwear",
+    "type": "Footwear",
+    "description": "Horseman Black Natty (Men) from Horseman Shoes, Ghana.",
+    "image": "/media/products/gh-horseman-black-natty-men.webp",
+    "imageSource": "https://horsemanshoes.com/hm_content/uploads/2020/03/Horseman-Natty-2-1-1-768x1024.jpg",
+    "source": "https://horsemanshoes.com/product/horseman-black-natty-men/",
+    "rights": "Maker catalogue photograph. Commercial permission unverified.",
+    "price": 900.0,
+    "options": [
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "46"
+    ],
+    "specs": {
+      "Size": "40, 41, 42, 43, 44, 45, 46"
+    },
+    "tags": [
+      "Made in Ghana",
+      "Footwear"
+    ]
+  }
+]
